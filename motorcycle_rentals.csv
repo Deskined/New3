@@ -1,0 +1,1001 @@
+Rental_ID,Customer_Name,Motorcycle_Brand,Motorcycle_Model,Motorcycle_Type,Rental_Branch,Rental_Status,Payment_Method,Rental_Price_PHP,Rental_Date,Return_Date
+1,Customer_1,KTM,Duke 790,Scooter,Cavite,Late Return,GCash,8328,2026-01-01,2026-01-03
+2,Customer_2,Suzuki,Duke 790,Touring,Cebu,Returned,GCash,9862,2026-01-02,2026-01-04
+3,Customer_3,Yamaha,Duke 790,Scooter,Cavite,Ongoing,Credit Card,10344,2026-01-03,2026-01-05
+4,Customer_4,Suzuki,Duke 790,Touring,Manila,Late Return,Cash,7831,2026-01-04,2026-01-06
+5,Customer_5,Suzuki,GSXR1000,Naked,Cavite,Ongoing,Credit Card,5012,2026-01-05,2026-01-07
+6,Customer_6,Honda,GSXR1000,Sport,Manila,Ongoing,Cash,14897,2026-01-06,2026-01-08
+7,Customer_7,Yamaha,CBR650R,Naked,Laguna,Returned,Cash,2999,2026-01-07,2026-01-09
+8,Customer_8,Yamaha,ZX25R,Sport,Cebu,Returned,GCash,11791,2026-01-08,2026-01-10
+9,Customer_9,Yamaha,Duke 790,Sport,Manila,Returned,GCash,3658,2026-01-09,2026-01-11
+10,Customer_10,Suzuki,CBR650R,Sport,Cavite,Late Return,Cash,11664,2026-01-10,2026-01-12
+11,Customer_11,KTM,ZX25R,Naked,Cebu,Returned,Credit Card,13617,2026-01-11,2026-01-13
+12,Customer_12,Yamaha,R1,Sport,Laguna,Returned,GCash,6662,2026-01-12,2026-01-14
+13,Customer_13,Suzuki,GSXR1000,Naked,Cebu,Late Return,Credit Card,11950,2026-01-13,2026-01-15
+14,Customer_14,Honda,ZX25R,Scooter,Manila,Late Return,GCash,5539,2026-01-14,2026-01-16
+15,Customer_15,KTM,R1,Touring,Laguna,Returned,GCash,3535,2026-01-15,2026-01-17
+16,Customer_16,Honda,ZX25R,Touring,Cavite,Returned,Credit Card,12963,2026-01-16,2026-01-18
+17,Customer_17,KTM,GSXR1000,Sport,Laguna,Returned,GCash,9477,2026-01-17,2026-01-19
+18,Customer_18,Suzuki,GSXR1000,Naked,Laguna,Returned,GCash,2357,2026-01-18,2026-01-20
+19,Customer_19,Kawasaki,CBR650R,Touring,Davao,Ongoing,Credit Card,5323,2026-01-19,2026-01-21
+20,Customer_20,KTM,Duke 790,Naked,Laguna,Ongoing,GCash,8270,2026-01-20,2026-01-22
+21,Customer_21,Honda,ZX25R,Naked,Laguna,Returned,GCash,10741,2026-01-21,2026-01-23
+22,Customer_22,Suzuki,ZX25R,Sport,Cebu,Ongoing,GCash,13682,2026-01-22,2026-01-24
+23,Customer_23,KTM,R1,Touring,Cavite,Late Return,Credit Card,1798,2026-01-23,2026-01-25
+24,Customer_24,Kawasaki,GSXR1000,Sport,Cebu,Ongoing,Cash,8744,2026-01-24,2026-01-26
+25,Customer_25,Kawasaki,ZX25R,Sport,Cebu,Ongoing,Credit Card,2423,2026-01-25,2026-01-27
+26,Customer_26,Yamaha,GSXR1000,Touring,Manila,Returned,Cash,5732,2026-01-26,2026-01-28
+27,Customer_27,Yamaha,ZX25R,Touring,Cebu,Ongoing,GCash,14831,2026-01-27,2026-01-29
+28,Customer_28,Honda,CBR650R,Scooter,Davao,Ongoing,Cash,5806,2026-01-28,2026-01-30
+29,Customer_29,KTM,Duke 790,Scooter,Davao,Ongoing,Credit Card,4299,2026-01-29,2026-01-31
+30,Customer_30,KTM,ZX25R,Naked,Manila,Ongoing,Credit Card,8078,2026-01-30,2026-02-01
+31,Customer_31,Yamaha,GSXR1000,Touring,Cavite,Late Return,GCash,6375,2026-01-31,2026-02-02
+32,Customer_32,KTM,CBR650R,Scooter,Cavite,Returned,Cash,6826,2026-02-01,2026-02-03
+33,Customer_33,KTM,ZX25R,Naked,Cebu,Returned,GCash,13754,2026-02-02,2026-02-04
+34,Customer_34,Kawasaki,R1,Naked,Cebu,Late Return,GCash,8082,2026-02-03,2026-02-05
+35,Customer_35,Yamaha,Duke 790,Naked,Cebu,Ongoing,Credit Card,13737,2026-02-04,2026-02-06
+36,Customer_36,Suzuki,ZX25R,Scooter,Cavite,Late Return,Cash,3302,2026-02-05,2026-02-07
+37,Customer_37,Yamaha,CBR650R,Touring,Laguna,Ongoing,Cash,12405,2026-02-06,2026-02-08
+38,Customer_38,Suzuki,R1,Sport,Davao,Late Return,Cash,14853,2026-02-07,2026-02-09
+39,Customer_39,Kawasaki,CBR650R,Naked,Laguna,Returned,Cash,14198,2026-02-08,2026-02-10
+40,Customer_40,Honda,CBR650R,Scooter,Laguna,Returned,GCash,12545,2026-02-09,2026-02-11
+41,Customer_41,KTM,R1,Scooter,Cavite,Returned,GCash,4157,2026-02-10,2026-02-12
+42,Customer_42,Kawasaki,CBR650R,Sport,Laguna,Ongoing,Credit Card,14214,2026-02-11,2026-02-13
+43,Customer_43,KTM,R1,Sport,Manila,Ongoing,GCash,4846,2026-02-12,2026-02-14
+44,Customer_44,Honda,ZX25R,Scooter,Cebu,Late Return,GCash,11163,2026-02-13,2026-02-15
+45,Customer_45,Honda,R1,Touring,Manila,Late Return,Credit Card,4449,2026-02-14,2026-02-16
+46,Customer_46,Kawasaki,R1,Sport,Davao,Returned,Credit Card,2441,2026-02-15,2026-02-17
+47,Customer_47,Honda,Duke 790,Scooter,Cebu,Ongoing,Credit Card,3407,2026-02-16,2026-02-18
+48,Customer_48,Suzuki,R1,Sport,Laguna,Late Return,GCash,6337,2026-02-17,2026-02-19
+49,Customer_49,Honda,R1,Touring,Davao,Ongoing,GCash,9605,2026-02-18,2026-02-20
+50,Customer_50,KTM,ZX25R,Naked,Cebu,Ongoing,Credit Card,2743,2026-02-19,2026-02-21
+51,Customer_51,KTM,Duke 790,Sport,Laguna,Returned,Credit Card,7196,2026-02-20,2026-02-22
+52,Customer_52,KTM,GSXR1000,Touring,Manila,Returned,Credit Card,14115,2026-02-21,2026-02-23
+53,Customer_53,KTM,ZX25R,Scooter,Cebu,Ongoing,GCash,2966,2026-02-22,2026-02-24
+54,Customer_54,Suzuki,ZX25R,Sport,Laguna,Ongoing,GCash,5457,2026-02-23,2026-02-25
+55,Customer_55,Yamaha,GSXR1000,Sport,Manila,Ongoing,Cash,3466,2026-02-24,2026-02-26
+56,Customer_56,Kawasaki,R1,Scooter,Davao,Ongoing,GCash,1875,2026-02-25,2026-02-27
+57,Customer_57,KTM,CBR650R,Naked,Davao,Returned,GCash,1762,2026-02-26,2026-02-28
+58,Customer_58,Honda,Duke 790,Scooter,Davao,Late Return,GCash,5862,2026-02-27,2026-03-01
+59,Customer_59,KTM,CBR650R,Sport,Davao,Returned,Credit Card,8002,2026-02-28,2026-03-02
+60,Customer_60,Honda,GSXR1000,Scooter,Cavite,Late Return,GCash,13080,2026-03-01,2026-03-03
+61,Customer_61,Honda,ZX25R,Touring,Cebu,Ongoing,Credit Card,13087,2026-03-02,2026-03-04
+62,Customer_62,KTM,ZX25R,Scooter,Cebu,Late Return,Cash,11636,2026-03-03,2026-03-05
+63,Customer_63,Suzuki,Duke 790,Sport,Cavite,Returned,Cash,9333,2026-03-04,2026-03-06
+64,Customer_64,Honda,ZX25R,Scooter,Laguna,Returned,Credit Card,3393,2026-03-05,2026-03-07
+65,Customer_65,Honda,ZX25R,Naked,Laguna,Ongoing,Credit Card,9606,2026-03-06,2026-03-08
+66,Customer_66,KTM,Duke 790,Scooter,Davao,Returned,Credit Card,13326,2026-03-07,2026-03-09
+67,Customer_67,Honda,Duke 790,Naked,Manila,Ongoing,GCash,3152,2026-03-08,2026-03-10
+68,Customer_68,Honda,GSXR1000,Touring,Laguna,Returned,Cash,7040,2026-03-09,2026-03-11
+69,Customer_69,KTM,ZX25R,Naked,Manila,Returned,Credit Card,13833,2026-03-10,2026-03-12
+70,Customer_70,KTM,ZX25R,Scooter,Cebu,Ongoing,GCash,5392,2026-03-11,2026-03-13
+71,Customer_71,Kawasaki,GSXR1000,Sport,Manila,Late Return,Cash,2099,2026-03-12,2026-03-14
+72,Customer_72,Suzuki,R1,Naked,Cebu,Returned,GCash,6315,2026-03-13,2026-03-15
+73,Customer_73,Suzuki,R1,Touring,Cavite,Late Return,Cash,3412,2026-03-14,2026-03-16
+74,Customer_74,Honda,R1,Naked,Cavite,Returned,GCash,10984,2026-03-15,2026-03-17
+75,Customer_75,Suzuki,GSXR1000,Naked,Davao,Returned,Cash,10292,2026-03-16,2026-03-18
+76,Customer_76,Honda,ZX25R,Naked,Laguna,Returned,Cash,10072,2026-03-17,2026-03-19
+77,Customer_77,Kawasaki,GSXR1000,Touring,Davao,Returned,GCash,5713,2026-03-18,2026-03-20
+78,Customer_78,KTM,GSXR1000,Scooter,Cebu,Late Return,Credit Card,5137,2026-03-19,2026-03-21
+79,Customer_79,KTM,R1,Naked,Davao,Late Return,Cash,11855,2026-03-20,2026-03-22
+80,Customer_80,KTM,CBR650R,Naked,Manila,Returned,Credit Card,14047,2026-03-21,2026-03-23
+81,Customer_81,Suzuki,ZX25R,Sport,Cebu,Returned,GCash,10790,2026-03-22,2026-03-24
+82,Customer_82,Kawasaki,R1,Touring,Cavite,Late Return,Credit Card,7099,2026-03-23,2026-03-25
+83,Customer_83,Suzuki,CBR650R,Naked,Laguna,Ongoing,Credit Card,7948,2026-03-24,2026-03-26
+84,Customer_84,Suzuki,CBR650R,Touring,Cebu,Ongoing,Credit Card,10057,2026-03-25,2026-03-27
+85,Customer_85,Kawasaki,Duke 790,Naked,Cebu,Late Return,Credit Card,12262,2026-03-26,2026-03-28
+86,Customer_86,Kawasaki,ZX25R,Scooter,Manila,Returned,Credit Card,13111,2026-03-27,2026-03-29
+87,Customer_87,Kawasaki,CBR650R,Scooter,Laguna,Returned,Cash,8882,2026-03-28,2026-03-30
+88,Customer_88,Kawasaki,R1,Naked,Cavite,Ongoing,Cash,12168,2026-03-29,2026-03-31
+89,Customer_89,KTM,Duke 790,Scooter,Cebu,Ongoing,Cash,10482,2026-03-30,2026-04-01
+90,Customer_90,Yamaha,ZX25R,Naked,Cebu,Late Return,GCash,5069,2026-03-31,2026-04-02
+91,Customer_91,Yamaha,GSXR1000,Scooter,Manila,Ongoing,Credit Card,9207,2026-04-01,2026-04-03
+92,Customer_92,Kawasaki,R1,Sport,Davao,Late Return,Cash,2246,2026-04-02,2026-04-04
+93,Customer_93,Yamaha,CBR650R,Sport,Cavite,Ongoing,GCash,10004,2026-04-03,2026-04-05
+94,Customer_94,Yamaha,CBR650R,Sport,Laguna,Ongoing,Cash,6133,2026-04-04,2026-04-06
+95,Customer_95,Kawasaki,R1,Touring,Cebu,Ongoing,Cash,2420,2026-04-05,2026-04-07
+96,Customer_96,Yamaha,CBR650R,Touring,Cebu,Returned,Credit Card,10769,2026-04-06,2026-04-08
+97,Customer_97,Suzuki,Duke 790,Sport,Cavite,Returned,GCash,8508,2026-04-07,2026-04-09
+98,Customer_98,Honda,ZX25R,Touring,Davao,Returned,Credit Card,12521,2026-04-08,2026-04-10
+99,Customer_99,Honda,Duke 790,Scooter,Cebu,Ongoing,Credit Card,3881,2026-04-09,2026-04-11
+100,Customer_100,Kawasaki,CBR650R,Naked,Cavite,Late Return,Cash,5118,2026-04-10,2026-04-12
+101,Customer_101,KTM,GSXR1000,Naked,Manila,Late Return,Credit Card,10489,2026-04-11,2026-04-13
+102,Customer_102,Kawasaki,ZX25R,Naked,Davao,Late Return,GCash,5943,2026-04-12,2026-04-14
+103,Customer_103,KTM,ZX25R,Sport,Laguna,Late Return,Credit Card,1772,2026-04-13,2026-04-15
+104,Customer_104,Honda,R1,Touring,Cebu,Returned,Credit Card,12702,2026-04-14,2026-04-16
+105,Customer_105,Kawasaki,R1,Scooter,Cavite,Returned,Credit Card,14507,2026-04-15,2026-04-17
+106,Customer_106,Suzuki,GSXR1000,Scooter,Manila,Ongoing,Cash,3273,2026-04-16,2026-04-18
+107,Customer_107,Yamaha,ZX25R,Sport,Laguna,Ongoing,GCash,4047,2026-04-17,2026-04-19
+108,Customer_108,KTM,GSXR1000,Scooter,Cavite,Late Return,Cash,4664,2026-04-18,2026-04-20
+109,Customer_109,Yamaha,R1,Scooter,Cavite,Returned,Cash,6280,2026-04-19,2026-04-21
+110,Customer_110,Yamaha,R1,Scooter,Laguna,Late Return,Cash,14409,2026-04-20,2026-04-22
+111,Customer_111,Kawasaki,ZX25R,Scooter,Manila,Ongoing,Cash,2446,2026-04-21,2026-04-23
+112,Customer_112,Yamaha,Duke 790,Touring,Manila,Ongoing,Cash,12357,2026-04-22,2026-04-24
+113,Customer_113,Suzuki,CBR650R,Scooter,Davao,Late Return,GCash,2006,2026-04-23,2026-04-25
+114,Customer_114,Yamaha,R1,Naked,Cebu,Ongoing,Credit Card,8219,2026-04-24,2026-04-26
+115,Customer_115,Kawasaki,R1,Sport,Laguna,Late Return,Cash,9935,2026-04-25,2026-04-27
+116,Customer_116,Suzuki,Duke 790,Touring,Laguna,Returned,Cash,10197,2026-04-26,2026-04-28
+117,Customer_117,Honda,Duke 790,Scooter,Laguna,Late Return,GCash,14209,2026-04-27,2026-04-29
+118,Customer_118,Yamaha,GSXR1000,Touring,Manila,Returned,GCash,12850,2026-04-28,2026-04-30
+119,Customer_119,Kawasaki,GSXR1000,Scooter,Cebu,Returned,Credit Card,7860,2026-04-29,2026-05-01
+120,Customer_120,Honda,CBR650R,Naked,Davao,Ongoing,GCash,9157,2026-04-30,2026-05-02
+121,Customer_121,Honda,CBR650R,Sport,Cavite,Ongoing,Credit Card,5090,2026-05-01,2026-05-03
+122,Customer_122,KTM,ZX25R,Scooter,Cavite,Ongoing,Cash,11564,2026-05-02,2026-05-04
+123,Customer_123,Suzuki,GSXR1000,Scooter,Laguna,Late Return,Cash,13485,2026-05-03,2026-05-05
+124,Customer_124,Yamaha,R1,Scooter,Cebu,Late Return,Credit Card,2692,2026-05-04,2026-05-06
+125,Customer_125,Kawasaki,GSXR1000,Scooter,Manila,Ongoing,GCash,14117,2026-05-05,2026-05-07
+126,Customer_126,KTM,R1,Sport,Cebu,Late Return,Credit Card,14437,2026-05-06,2026-05-08
+127,Customer_127,Suzuki,Duke 790,Sport,Cebu,Ongoing,GCash,2964,2026-05-07,2026-05-09
+128,Customer_128,KTM,GSXR1000,Naked,Manila,Late Return,Cash,1890,2026-05-08,2026-05-10
+129,Customer_129,Suzuki,Duke 790,Sport,Laguna,Returned,GCash,7115,2026-05-09,2026-05-11
+130,Customer_130,Suzuki,CBR650R,Scooter,Cebu,Returned,Credit Card,14168,2026-05-10,2026-05-12
+131,Customer_131,Yamaha,CBR650R,Naked,Cavite,Ongoing,Credit Card,13069,2026-05-11,2026-05-13
+132,Customer_132,Suzuki,ZX25R,Naked,Manila,Late Return,Cash,14529,2026-05-12,2026-05-14
+133,Customer_133,KTM,GSXR1000,Naked,Davao,Late Return,GCash,7606,2026-05-13,2026-05-15
+134,Customer_134,Suzuki,Duke 790,Scooter,Laguna,Returned,GCash,14607,2026-05-14,2026-05-16
+135,Customer_135,Yamaha,R1,Touring,Manila,Returned,GCash,10364,2026-05-15,2026-05-17
+136,Customer_136,Yamaha,CBR650R,Scooter,Davao,Ongoing,Cash,4060,2026-05-16,2026-05-18
+137,Customer_137,KTM,CBR650R,Sport,Davao,Returned,GCash,7367,2026-05-17,2026-05-19
+138,Customer_138,Honda,R1,Sport,Cebu,Ongoing,Credit Card,2711,2026-05-18,2026-05-20
+139,Customer_139,Honda,Duke 790,Scooter,Cebu,Returned,GCash,10621,2026-05-19,2026-05-21
+140,Customer_140,Suzuki,Duke 790,Scooter,Cebu,Returned,Cash,3039,2026-05-20,2026-05-22
+141,Customer_141,Kawasaki,GSXR1000,Naked,Manila,Late Return,GCash,10604,2026-05-21,2026-05-23
+142,Customer_142,Suzuki,GSXR1000,Scooter,Manila,Returned,GCash,2143,2026-05-22,2026-05-24
+143,Customer_143,KTM,ZX25R,Naked,Laguna,Returned,Credit Card,14214,2026-05-23,2026-05-25
+144,Customer_144,KTM,CBR650R,Sport,Cebu,Ongoing,GCash,10193,2026-05-24,2026-05-26
+145,Customer_145,KTM,GSXR1000,Naked,Davao,Returned,Credit Card,10421,2026-05-25,2026-05-27
+146,Customer_146,KTM,Duke 790,Scooter,Cavite,Ongoing,Credit Card,2783,2026-05-26,2026-05-28
+147,Customer_147,KTM,R1,Sport,Laguna,Returned,Cash,9180,2026-05-27,2026-05-29
+148,Customer_148,Yamaha,Duke 790,Touring,Manila,Returned,Credit Card,11810,2026-05-28,2026-05-30
+149,Customer_149,Honda,CBR650R,Naked,Laguna,Ongoing,Credit Card,8845,2026-05-29,2026-05-31
+150,Customer_150,KTM,Duke 790,Sport,Laguna,Late Return,Cash,14244,2026-05-30,2026-06-01
+151,Customer_151,Kawasaki,ZX25R,Naked,Laguna,Ongoing,Credit Card,5886,2026-05-31,2026-06-02
+152,Customer_152,Kawasaki,CBR650R,Sport,Laguna,Ongoing,Cash,13528,2026-06-01,2026-06-03
+153,Customer_153,Kawasaki,R1,Sport,Cavite,Ongoing,GCash,2419,2026-06-02,2026-06-04
+154,Customer_154,Kawasaki,ZX25R,Naked,Cebu,Late Return,Cash,13742,2026-06-03,2026-06-05
+155,Customer_155,Yamaha,CBR650R,Touring,Davao,Returned,Credit Card,3839,2026-06-04,2026-06-06
+156,Customer_156,Kawasaki,R1,Sport,Laguna,Ongoing,Cash,10447,2026-06-05,2026-06-07
+157,Customer_157,KTM,ZX25R,Sport,Laguna,Ongoing,Credit Card,7430,2026-06-06,2026-06-08
+158,Customer_158,Suzuki,ZX25R,Sport,Laguna,Late Return,GCash,6902,2026-06-07,2026-06-09
+159,Customer_159,Kawasaki,CBR650R,Touring,Cebu,Ongoing,Cash,7163,2026-06-08,2026-06-10
+160,Customer_160,Yamaha,GSXR1000,Touring,Manila,Returned,GCash,11561,2026-06-09,2026-06-11
+161,Customer_161,Yamaha,ZX25R,Scooter,Manila,Late Return,Credit Card,14164,2026-06-10,2026-06-12
+162,Customer_162,Kawasaki,ZX25R,Naked,Cavite,Returned,Credit Card,6775,2026-06-11,2026-06-13
+163,Customer_163,Suzuki,R1,Touring,Manila,Returned,GCash,2007,2026-06-12,2026-06-14
+164,Customer_164,Kawasaki,Duke 790,Naked,Laguna,Late Return,Cash,2936,2026-06-13,2026-06-15
+165,Customer_165,Yamaha,CBR650R,Scooter,Laguna,Ongoing,Cash,12267,2026-06-14,2026-06-16
+166,Customer_166,Honda,CBR650R,Naked,Laguna,Returned,Credit Card,13118,2026-06-15,2026-06-17
+167,Customer_167,KTM,GSXR1000,Touring,Cavite,Returned,GCash,10250,2026-06-16,2026-06-18
+168,Customer_168,Yamaha,GSXR1000,Naked,Laguna,Returned,GCash,8854,2026-06-17,2026-06-19
+169,Customer_169,Kawasaki,CBR650R,Touring,Manila,Returned,Cash,12794,2026-06-18,2026-06-20
+170,Customer_170,KTM,GSXR1000,Naked,Cebu,Late Return,Cash,6016,2026-06-19,2026-06-21
+171,Customer_171,Kawasaki,R1,Touring,Cebu,Late Return,Cash,5122,2026-06-20,2026-06-22
+172,Customer_172,Kawasaki,CBR650R,Touring,Davao,Returned,GCash,5899,2026-06-21,2026-06-23
+173,Customer_173,Honda,GSXR1000,Naked,Manila,Ongoing,Cash,6537,2026-06-22,2026-06-24
+174,Customer_174,KTM,CBR650R,Scooter,Laguna,Returned,Cash,13749,2026-06-23,2026-06-25
+175,Customer_175,KTM,Duke 790,Sport,Cebu,Ongoing,Credit Card,9611,2026-06-24,2026-06-26
+176,Customer_176,Honda,ZX25R,Scooter,Manila,Returned,Cash,5215,2026-06-25,2026-06-27
+177,Customer_177,Yamaha,CBR650R,Naked,Cebu,Ongoing,Cash,9337,2026-06-26,2026-06-28
+178,Customer_178,Kawasaki,ZX25R,Scooter,Laguna,Returned,GCash,2801,2026-06-27,2026-06-29
+179,Customer_179,Suzuki,GSXR1000,Touring,Cebu,Ongoing,GCash,8870,2026-06-28,2026-06-30
+180,Customer_180,Kawasaki,ZX25R,Sport,Davao,Returned,Credit Card,6685,2026-06-29,2026-07-01
+181,Customer_181,Kawasaki,CBR650R,Naked,Davao,Returned,Cash,3655,2026-06-30,2026-07-02
+182,Customer_182,Yamaha,Duke 790,Naked,Cebu,Ongoing,Credit Card,7911,2026-07-01,2026-07-03
+183,Customer_183,Kawasaki,GSXR1000,Naked,Manila,Late Return,GCash,7865,2026-07-02,2026-07-04
+184,Customer_184,Honda,CBR650R,Sport,Manila,Ongoing,Credit Card,2192,2026-07-03,2026-07-05
+185,Customer_185,Honda,GSXR1000,Touring,Manila,Late Return,GCash,14042,2026-07-04,2026-07-06
+186,Customer_186,KTM,R1,Naked,Cebu,Returned,Credit Card,2978,2026-07-05,2026-07-07
+187,Customer_187,Suzuki,ZX25R,Scooter,Manila,Ongoing,Credit Card,7896,2026-07-06,2026-07-08
+188,Customer_188,Kawasaki,R1,Naked,Laguna,Ongoing,Cash,9948,2026-07-07,2026-07-09
+189,Customer_189,Kawasaki,CBR650R,Naked,Davao,Ongoing,Credit Card,12122,2026-07-08,2026-07-10
+190,Customer_190,Yamaha,Duke 790,Naked,Laguna,Late Return,Cash,1941,2026-07-09,2026-07-11
+191,Customer_191,Honda,GSXR1000,Naked,Manila,Late Return,Cash,11573,2026-07-10,2026-07-12
+192,Customer_192,Suzuki,ZX25R,Touring,Laguna,Returned,Cash,4146,2026-07-11,2026-07-13
+193,Customer_193,KTM,GSXR1000,Scooter,Manila,Late Return,Cash,6709,2026-07-12,2026-07-14
+194,Customer_194,Honda,CBR650R,Touring,Cebu,Late Return,Credit Card,13512,2026-07-13,2026-07-15
+195,Customer_195,KTM,GSXR1000,Scooter,Laguna,Returned,GCash,8033,2026-07-14,2026-07-16
+196,Customer_196,Yamaha,ZX25R,Naked,Cebu,Ongoing,GCash,6177,2026-07-15,2026-07-17
+197,Customer_197,Yamaha,CBR650R,Sport,Cebu,Ongoing,GCash,8711,2026-07-16,2026-07-18
+198,Customer_198,Kawasaki,GSXR1000,Touring,Cavite,Returned,Credit Card,11427,2026-07-17,2026-07-19
+199,Customer_199,Suzuki,Duke 790,Sport,Manila,Ongoing,Cash,13427,2026-07-18,2026-07-20
+200,Customer_200,KTM,CBR650R,Touring,Davao,Late Return,GCash,4145,2026-07-19,2026-07-21
+201,Customer_201,Honda,CBR650R,Naked,Manila,Returned,Credit Card,9710,2026-07-20,2026-07-22
+202,Customer_202,Yamaha,Duke 790,Touring,Davao,Returned,Cash,10816,2026-07-21,2026-07-23
+203,Customer_203,Kawasaki,R1,Naked,Manila,Returned,GCash,13677,2026-07-22,2026-07-24
+204,Customer_204,Kawasaki,ZX25R,Touring,Cebu,Ongoing,Cash,12346,2026-07-23,2026-07-25
+205,Customer_205,KTM,R1,Naked,Laguna,Returned,GCash,9433,2026-07-24,2026-07-26
+206,Customer_206,Yamaha,GSXR1000,Naked,Laguna,Returned,GCash,6976,2026-07-25,2026-07-27
+207,Customer_207,Suzuki,Duke 790,Scooter,Cavite,Returned,GCash,9428,2026-07-26,2026-07-28
+208,Customer_208,Yamaha,R1,Naked,Davao,Ongoing,Cash,3580,2026-07-27,2026-07-29
+209,Customer_209,KTM,CBR650R,Scooter,Davao,Late Return,Credit Card,7589,2026-07-28,2026-07-30
+210,Customer_210,KTM,GSXR1000,Naked,Davao,Returned,Cash,8896,2026-07-29,2026-07-31
+211,Customer_211,Yamaha,GSXR1000,Sport,Cebu,Late Return,GCash,11239,2026-07-30,2026-08-01
+212,Customer_212,KTM,R1,Naked,Davao,Ongoing,Cash,9297,2026-07-31,2026-08-02
+213,Customer_213,Yamaha,R1,Sport,Laguna,Ongoing,Credit Card,2361,2026-08-01,2026-08-03
+214,Customer_214,Honda,Duke 790,Sport,Cebu,Ongoing,Cash,9846,2026-08-02,2026-08-04
+215,Customer_215,Yamaha,ZX25R,Naked,Manila,Ongoing,Credit Card,4994,2026-08-03,2026-08-05
+216,Customer_216,Yamaha,R1,Sport,Davao,Late Return,Credit Card,2404,2026-08-04,2026-08-06
+217,Customer_217,KTM,R1,Scooter,Davao,Returned,Cash,2769,2026-08-05,2026-08-07
+218,Customer_218,KTM,CBR650R,Touring,Manila,Ongoing,GCash,1904,2026-08-06,2026-08-08
+219,Customer_219,Kawasaki,GSXR1000,Naked,Davao,Ongoing,Credit Card,10535,2026-08-07,2026-08-09
+220,Customer_220,Kawasaki,ZX25R,Sport,Manila,Late Return,Cash,11474,2026-08-08,2026-08-10
+221,Customer_221,Honda,CBR650R,Naked,Cebu,Late Return,Credit Card,11256,2026-08-09,2026-08-11
+222,Customer_222,Kawasaki,Duke 790,Scooter,Laguna,Ongoing,GCash,2684,2026-08-10,2026-08-12
+223,Customer_223,Yamaha,Duke 790,Naked,Manila,Returned,Cash,10438,2026-08-11,2026-08-13
+224,Customer_224,KTM,R1,Naked,Cavite,Returned,Cash,3225,2026-08-12,2026-08-14
+225,Customer_225,Kawasaki,R1,Sport,Manila,Ongoing,Cash,12880,2026-08-13,2026-08-15
+226,Customer_226,Kawasaki,Duke 790,Scooter,Davao,Late Return,GCash,9962,2026-08-14,2026-08-16
+227,Customer_227,Honda,R1,Touring,Cebu,Ongoing,Credit Card,14557,2026-08-15,2026-08-17
+228,Customer_228,Honda,ZX25R,Touring,Cebu,Ongoing,Cash,7311,2026-08-16,2026-08-18
+229,Customer_229,Yamaha,R1,Sport,Manila,Late Return,Credit Card,7106,2026-08-17,2026-08-19
+230,Customer_230,KTM,GSXR1000,Naked,Laguna,Ongoing,Credit Card,5456,2026-08-18,2026-08-20
+231,Customer_231,Honda,R1,Sport,Cavite,Ongoing,GCash,1671,2026-08-19,2026-08-21
+232,Customer_232,Kawasaki,CBR650R,Sport,Cebu,Ongoing,Cash,9965,2026-08-20,2026-08-22
+233,Customer_233,KTM,ZX25R,Sport,Davao,Late Return,Credit Card,3806,2026-08-21,2026-08-23
+234,Customer_234,KTM,CBR650R,Naked,Davao,Returned,Cash,10850,2026-08-22,2026-08-24
+235,Customer_235,Kawasaki,CBR650R,Scooter,Laguna,Returned,Cash,11398,2026-08-23,2026-08-25
+236,Customer_236,Honda,GSXR1000,Sport,Cebu,Late Return,GCash,11463,2026-08-24,2026-08-26
+237,Customer_237,Kawasaki,ZX25R,Naked,Manila,Returned,Cash,1921,2026-08-25,2026-08-27
+238,Customer_238,KTM,ZX25R,Scooter,Davao,Ongoing,Cash,7040,2026-08-26,2026-08-28
+239,Customer_239,Suzuki,ZX25R,Sport,Laguna,Returned,Credit Card,10901,2026-08-27,2026-08-29
+240,Customer_240,Suzuki,ZX25R,Touring,Cebu,Ongoing,GCash,6175,2026-08-28,2026-08-30
+241,Customer_241,Yamaha,ZX25R,Scooter,Cebu,Returned,Cash,10582,2026-08-29,2026-08-31
+242,Customer_242,Kawasaki,GSXR1000,Sport,Cebu,Late Return,Credit Card,14509,2026-08-30,2026-09-01
+243,Customer_243,Kawasaki,R1,Scooter,Cebu,Returned,GCash,12959,2026-08-31,2026-09-02
+244,Customer_244,Yamaha,CBR650R,Scooter,Cebu,Returned,GCash,14668,2026-09-01,2026-09-03
+245,Customer_245,Yamaha,ZX25R,Scooter,Davao,Returned,Credit Card,14909,2026-09-02,2026-09-04
+246,Customer_246,Yamaha,R1,Scooter,Laguna,Late Return,Credit Card,8248,2026-09-03,2026-09-05
+247,Customer_247,KTM,R1,Scooter,Cebu,Returned,Credit Card,7603,2026-09-04,2026-09-06
+248,Customer_248,Kawasaki,CBR650R,Scooter,Cavite,Late Return,Credit Card,2973,2026-09-05,2026-09-07
+249,Customer_249,KTM,GSXR1000,Sport,Cavite,Ongoing,Credit Card,4743,2026-09-06,2026-09-08
+250,Customer_250,Yamaha,Duke 790,Touring,Laguna,Returned,Cash,14170,2026-09-07,2026-09-09
+251,Customer_251,Kawasaki,Duke 790,Naked,Manila,Late Return,Cash,3681,2026-09-08,2026-09-10
+252,Customer_252,KTM,R1,Scooter,Manila,Late Return,GCash,11141,2026-09-09,2026-09-11
+253,Customer_253,KTM,CBR650R,Naked,Manila,Returned,Cash,4596,2026-09-10,2026-09-12
+254,Customer_254,Yamaha,Duke 790,Sport,Cavite,Ongoing,Cash,8146,2026-09-11,2026-09-13
+255,Customer_255,Kawasaki,R1,Scooter,Manila,Late Return,Cash,12948,2026-09-12,2026-09-14
+256,Customer_256,Yamaha,GSXR1000,Touring,Davao,Returned,Credit Card,12848,2026-09-13,2026-09-15
+257,Customer_257,Kawasaki,Duke 790,Naked,Cebu,Ongoing,GCash,11282,2026-09-14,2026-09-16
+258,Customer_258,Suzuki,R1,Scooter,Cavite,Late Return,GCash,7382,2026-09-15,2026-09-17
+259,Customer_259,Honda,R1,Sport,Laguna,Late Return,GCash,13931,2026-09-16,2026-09-18
+260,Customer_260,Honda,ZX25R,Touring,Laguna,Ongoing,GCash,7482,2026-09-17,2026-09-19
+261,Customer_261,Honda,GSXR1000,Naked,Cebu,Ongoing,Cash,13673,2026-09-18,2026-09-20
+262,Customer_262,Yamaha,ZX25R,Naked,Cavite,Returned,Cash,7298,2026-09-19,2026-09-21
+263,Customer_263,Suzuki,CBR650R,Scooter,Manila,Returned,Credit Card,11127,2026-09-20,2026-09-22
+264,Customer_264,Kawasaki,ZX25R,Touring,Manila,Late Return,GCash,9915,2026-09-21,2026-09-23
+265,Customer_265,KTM,ZX25R,Touring,Davao,Ongoing,Cash,9911,2026-09-22,2026-09-24
+266,Customer_266,Kawasaki,Duke 790,Touring,Davao,Ongoing,Cash,13966,2026-09-23,2026-09-25
+267,Customer_267,KTM,R1,Touring,Manila,Ongoing,Credit Card,11346,2026-09-24,2026-09-26
+268,Customer_268,Kawasaki,GSXR1000,Sport,Laguna,Late Return,Credit Card,14220,2026-09-25,2026-09-27
+269,Customer_269,Suzuki,ZX25R,Touring,Laguna,Ongoing,Credit Card,9956,2026-09-26,2026-09-28
+270,Customer_270,KTM,GSXR1000,Naked,Davao,Ongoing,Cash,10645,2026-09-27,2026-09-29
+271,Customer_271,Yamaha,ZX25R,Naked,Cebu,Late Return,Cash,6024,2026-09-28,2026-09-30
+272,Customer_272,Kawasaki,CBR650R,Sport,Manila,Returned,Credit Card,13425,2026-09-29,2026-10-01
+273,Customer_273,Kawasaki,ZX25R,Naked,Davao,Returned,GCash,8059,2026-09-30,2026-10-02
+274,Customer_274,KTM,Duke 790,Naked,Davao,Late Return,Credit Card,9120,2026-10-01,2026-10-03
+275,Customer_275,Yamaha,R1,Touring,Manila,Ongoing,Credit Card,4274,2026-10-02,2026-10-04
+276,Customer_276,Yamaha,CBR650R,Naked,Manila,Late Return,Credit Card,7173,2026-10-03,2026-10-05
+277,Customer_277,Suzuki,ZX25R,Sport,Laguna,Returned,Credit Card,4624,2026-10-04,2026-10-06
+278,Customer_278,Yamaha,GSXR1000,Touring,Cebu,Returned,Cash,10171,2026-10-05,2026-10-07
+279,Customer_279,Yamaha,CBR650R,Scooter,Cebu,Late Return,GCash,13206,2026-10-06,2026-10-08
+280,Customer_280,Yamaha,CBR650R,Touring,Manila,Late Return,Credit Card,2853,2026-10-07,2026-10-09
+281,Customer_281,Honda,ZX25R,Sport,Cavite,Returned,GCash,13014,2026-10-08,2026-10-10
+282,Customer_282,Suzuki,CBR650R,Touring,Davao,Late Return,GCash,13570,2026-10-09,2026-10-11
+283,Customer_283,Kawasaki,GSXR1000,Touring,Davao,Returned,GCash,10581,2026-10-10,2026-10-12
+284,Customer_284,KTM,CBR650R,Sport,Manila,Late Return,Credit Card,5354,2026-10-11,2026-10-13
+285,Customer_285,Kawasaki,GSXR1000,Touring,Cavite,Late Return,Cash,9634,2026-10-12,2026-10-14
+286,Customer_286,Suzuki,ZX25R,Sport,Laguna,Late Return,Credit Card,2424,2026-10-13,2026-10-15
+287,Customer_287,KTM,R1,Sport,Manila,Returned,GCash,3670,2026-10-14,2026-10-16
+288,Customer_288,Suzuki,CBR650R,Scooter,Manila,Late Return,GCash,11594,2026-10-15,2026-10-17
+289,Customer_289,Yamaha,R1,Naked,Davao,Returned,Cash,7006,2026-10-16,2026-10-18
+290,Customer_290,KTM,GSXR1000,Naked,Manila,Returned,Credit Card,14565,2026-10-17,2026-10-19
+291,Customer_291,Yamaha,CBR650R,Touring,Manila,Late Return,GCash,3895,2026-10-18,2026-10-20
+292,Customer_292,Kawasaki,Duke 790,Touring,Manila,Late Return,Cash,9720,2026-10-19,2026-10-21
+293,Customer_293,Kawasaki,R1,Scooter,Davao,Returned,GCash,9726,2026-10-20,2026-10-22
+294,Customer_294,KTM,CBR650R,Scooter,Laguna,Returned,Cash,13281,2026-10-21,2026-10-23
+295,Customer_295,KTM,R1,Scooter,Laguna,Ongoing,Cash,7015,2026-10-22,2026-10-24
+296,Customer_296,Suzuki,CBR650R,Sport,Manila,Returned,Credit Card,4170,2026-10-23,2026-10-25
+297,Customer_297,Suzuki,ZX25R,Scooter,Davao,Ongoing,GCash,4865,2026-10-24,2026-10-26
+298,Customer_298,Yamaha,R1,Scooter,Laguna,Ongoing,Credit Card,2088,2026-10-25,2026-10-27
+299,Customer_299,KTM,Duke 790,Touring,Laguna,Ongoing,GCash,12910,2026-10-26,2026-10-28
+300,Customer_300,Kawasaki,Duke 790,Scooter,Laguna,Late Return,Credit Card,4638,2026-10-27,2026-10-29
+301,Customer_301,Suzuki,GSXR1000,Sport,Davao,Late Return,GCash,10595,2026-10-28,2026-10-30
+302,Customer_302,Suzuki,CBR650R,Sport,Davao,Returned,Credit Card,8163,2026-10-29,2026-10-31
+303,Customer_303,Kawasaki,R1,Touring,Manila,Ongoing,Cash,5586,2026-10-30,2026-11-01
+304,Customer_304,Suzuki,GSXR1000,Scooter,Cebu,Late Return,GCash,11861,2026-10-31,2026-11-02
+305,Customer_305,Yamaha,R1,Scooter,Laguna,Late Return,GCash,10031,2026-11-01,2026-11-03
+306,Customer_306,KTM,CBR650R,Sport,Cebu,Late Return,Cash,5770,2026-11-02,2026-11-04
+307,Customer_307,Kawasaki,Duke 790,Scooter,Davao,Late Return,Credit Card,7519,2026-11-03,2026-11-05
+308,Customer_308,KTM,ZX25R,Scooter,Davao,Late Return,GCash,11406,2026-11-04,2026-11-06
+309,Customer_309,Suzuki,Duke 790,Scooter,Davao,Ongoing,GCash,14384,2026-11-05,2026-11-07
+310,Customer_310,Suzuki,GSXR1000,Naked,Cebu,Ongoing,Credit Card,14238,2026-11-06,2026-11-08
+311,Customer_311,Kawasaki,ZX25R,Touring,Davao,Ongoing,Cash,2056,2026-11-07,2026-11-09
+312,Customer_312,Yamaha,GSXR1000,Naked,Manila,Ongoing,Credit Card,14947,2026-11-08,2026-11-10
+313,Customer_313,Honda,CBR650R,Touring,Davao,Returned,Credit Card,9522,2026-11-09,2026-11-11
+314,Customer_314,Kawasaki,ZX25R,Sport,Cavite,Ongoing,Credit Card,12779,2026-11-10,2026-11-12
+315,Customer_315,Honda,GSXR1000,Scooter,Cebu,Late Return,GCash,6952,2026-11-11,2026-11-13
+316,Customer_316,Honda,CBR650R,Touring,Cavite,Ongoing,Cash,12958,2026-11-12,2026-11-14
+317,Customer_317,Yamaha,Duke 790,Naked,Davao,Returned,Cash,5067,2026-11-13,2026-11-15
+318,Customer_318,Honda,CBR650R,Scooter,Manila,Late Return,Credit Card,11748,2026-11-14,2026-11-16
+319,Customer_319,Honda,R1,Sport,Laguna,Ongoing,GCash,5399,2026-11-15,2026-11-17
+320,Customer_320,Yamaha,CBR650R,Touring,Davao,Ongoing,Credit Card,7977,2026-11-16,2026-11-18
+321,Customer_321,Honda,CBR650R,Touring,Manila,Ongoing,GCash,9000,2026-11-17,2026-11-19
+322,Customer_322,Honda,R1,Touring,Cebu,Late Return,GCash,2516,2026-11-18,2026-11-20
+323,Customer_323,Honda,GSXR1000,Scooter,Cavite,Late Return,GCash,7970,2026-11-19,2026-11-21
+324,Customer_324,Kawasaki,GSXR1000,Naked,Cavite,Returned,GCash,3562,2026-11-20,2026-11-22
+325,Customer_325,Kawasaki,CBR650R,Naked,Cavite,Late Return,Cash,10530,2026-11-21,2026-11-23
+326,Customer_326,Kawasaki,R1,Touring,Cebu,Late Return,GCash,11329,2026-11-22,2026-11-24
+327,Customer_327,Yamaha,R1,Sport,Manila,Ongoing,GCash,5821,2026-11-23,2026-11-25
+328,Customer_328,Suzuki,Duke 790,Sport,Cebu,Late Return,Credit Card,4996,2026-11-24,2026-11-26
+329,Customer_329,Honda,GSXR1000,Naked,Cavite,Ongoing,Credit Card,3313,2026-11-25,2026-11-27
+330,Customer_330,Honda,ZX25R,Sport,Davao,Ongoing,Cash,13171,2026-11-26,2026-11-28
+331,Customer_331,Yamaha,GSXR1000,Naked,Laguna,Late Return,Credit Card,7756,2026-11-27,2026-11-29
+332,Customer_332,Honda,GSXR1000,Touring,Cebu,Returned,GCash,11143,2026-11-28,2026-11-30
+333,Customer_333,Kawasaki,Duke 790,Naked,Cebu,Returned,Credit Card,3813,2026-11-29,2026-12-01
+334,Customer_334,Suzuki,ZX25R,Naked,Manila,Late Return,Cash,11206,2026-11-30,2026-12-02
+335,Customer_335,KTM,Duke 790,Touring,Manila,Returned,Credit Card,2731,2026-12-01,2026-12-03
+336,Customer_336,Honda,ZX25R,Sport,Cebu,Ongoing,Credit Card,11337,2026-12-02,2026-12-04
+337,Customer_337,Kawasaki,CBR650R,Naked,Cavite,Ongoing,Cash,7331,2026-12-03,2026-12-05
+338,Customer_338,KTM,ZX25R,Naked,Laguna,Late Return,Cash,4499,2026-12-04,2026-12-06
+339,Customer_339,Suzuki,Duke 790,Touring,Manila,Returned,GCash,4940,2026-12-05,2026-12-07
+340,Customer_340,KTM,GSXR1000,Sport,Cavite,Returned,Credit Card,5556,2026-12-06,2026-12-08
+341,Customer_341,Kawasaki,ZX25R,Naked,Davao,Ongoing,GCash,1805,2026-12-07,2026-12-09
+342,Customer_342,KTM,ZX25R,Touring,Manila,Late Return,Credit Card,13228,2026-12-08,2026-12-10
+343,Customer_343,Yamaha,R1,Naked,Cavite,Returned,Credit Card,11415,2026-12-09,2026-12-11
+344,Customer_344,KTM,GSXR1000,Scooter,Cavite,Late Return,GCash,3189,2026-12-10,2026-12-12
+345,Customer_345,Honda,CBR650R,Touring,Laguna,Returned,Credit Card,11209,2026-12-11,2026-12-13
+346,Customer_346,Honda,Duke 790,Sport,Laguna,Ongoing,Credit Card,5417,2026-12-12,2026-12-14
+347,Customer_347,Yamaha,CBR650R,Sport,Davao,Ongoing,Credit Card,8580,2026-12-13,2026-12-15
+348,Customer_348,Kawasaki,GSXR1000,Sport,Cavite,Late Return,Cash,10111,2026-12-14,2026-12-16
+349,Customer_349,Honda,ZX25R,Sport,Cavite,Ongoing,GCash,4436,2026-12-15,2026-12-17
+350,Customer_350,Suzuki,ZX25R,Naked,Laguna,Returned,Cash,5362,2026-12-16,2026-12-18
+351,Customer_351,Honda,GSXR1000,Naked,Manila,Ongoing,GCash,13921,2026-12-17,2026-12-19
+352,Customer_352,Honda,ZX25R,Sport,Manila,Late Return,GCash,11142,2026-12-18,2026-12-20
+353,Customer_353,Kawasaki,ZX25R,Sport,Cebu,Late Return,Credit Card,12788,2026-12-19,2026-12-21
+354,Customer_354,KTM,ZX25R,Sport,Laguna,Late Return,GCash,7149,2026-12-20,2026-12-22
+355,Customer_355,Honda,Duke 790,Naked,Cebu,Returned,Cash,4761,2026-12-21,2026-12-23
+356,Customer_356,Yamaha,Duke 790,Sport,Laguna,Returned,Cash,10856,2026-12-22,2026-12-24
+357,Customer_357,KTM,R1,Sport,Davao,Returned,Cash,11561,2026-12-23,2026-12-25
+358,Customer_358,Suzuki,CBR650R,Scooter,Cavite,Returned,GCash,3319,2026-12-24,2026-12-26
+359,Customer_359,Kawasaki,GSXR1000,Scooter,Davao,Returned,Cash,12397,2026-12-25,2026-12-27
+360,Customer_360,Suzuki,GSXR1000,Sport,Laguna,Ongoing,GCash,13207,2026-12-26,2026-12-28
+361,Customer_361,KTM,GSXR1000,Touring,Cavite,Returned,Cash,2842,2026-12-27,2026-12-29
+362,Customer_362,KTM,R1,Sport,Manila,Returned,Cash,7060,2026-12-28,2026-12-30
+363,Customer_363,KTM,Duke 790,Scooter,Manila,Ongoing,GCash,3726,2026-12-29,2026-12-31
+364,Customer_364,Suzuki,R1,Touring,Cebu,Returned,Cash,2579,2026-12-30,2027-01-01
+365,Customer_365,KTM,GSXR1000,Touring,Laguna,Late Return,Credit Card,14966,2026-12-31,2027-01-02
+366,Customer_366,Suzuki,CBR650R,Sport,Laguna,Returned,GCash,5706,2027-01-01,2027-01-03
+367,Customer_367,KTM,ZX25R,Scooter,Manila,Returned,GCash,7780,2027-01-02,2027-01-04
+368,Customer_368,Yamaha,Duke 790,Scooter,Davao,Late Return,GCash,14255,2027-01-03,2027-01-05
+369,Customer_369,KTM,Duke 790,Touring,Cavite,Late Return,Credit Card,12471,2027-01-04,2027-01-06
+370,Customer_370,Suzuki,R1,Sport,Davao,Late Return,GCash,12220,2027-01-05,2027-01-07
+371,Customer_371,Honda,Duke 790,Naked,Davao,Late Return,Cash,8735,2027-01-06,2027-01-08
+372,Customer_372,KTM,GSXR1000,Naked,Manila,Returned,Cash,2313,2027-01-07,2027-01-09
+373,Customer_373,Honda,GSXR1000,Scooter,Manila,Late Return,Cash,6589,2027-01-08,2027-01-10
+374,Customer_374,Yamaha,R1,Naked,Manila,Late Return,GCash,3531,2027-01-09,2027-01-11
+375,Customer_375,Kawasaki,GSXR1000,Scooter,Cebu,Ongoing,Cash,10014,2027-01-10,2027-01-12
+376,Customer_376,Yamaha,CBR650R,Scooter,Davao,Late Return,GCash,12661,2027-01-11,2027-01-13
+377,Customer_377,KTM,R1,Scooter,Laguna,Late Return,Cash,10595,2027-01-12,2027-01-14
+378,Customer_378,Honda,CBR650R,Naked,Cavite,Ongoing,Credit Card,11233,2027-01-13,2027-01-15
+379,Customer_379,Honda,ZX25R,Scooter,Cebu,Ongoing,Credit Card,7411,2027-01-14,2027-01-16
+380,Customer_380,Suzuki,CBR650R,Touring,Laguna,Returned,Credit Card,13195,2027-01-15,2027-01-17
+381,Customer_381,Honda,ZX25R,Sport,Davao,Ongoing,Credit Card,4153,2027-01-16,2027-01-18
+382,Customer_382,Suzuki,ZX25R,Sport,Manila,Returned,GCash,12168,2027-01-17,2027-01-19
+383,Customer_383,Kawasaki,CBR650R,Scooter,Davao,Ongoing,Cash,4840,2027-01-18,2027-01-20
+384,Customer_384,KTM,R1,Sport,Cavite,Ongoing,Credit Card,9376,2027-01-19,2027-01-21
+385,Customer_385,Suzuki,GSXR1000,Naked,Cebu,Returned,GCash,13935,2027-01-20,2027-01-22
+386,Customer_386,Kawasaki,GSXR1000,Naked,Cebu,Ongoing,Credit Card,2641,2027-01-21,2027-01-23
+387,Customer_387,Honda,ZX25R,Sport,Cavite,Returned,Credit Card,10541,2027-01-22,2027-01-24
+388,Customer_388,Honda,ZX25R,Naked,Laguna,Ongoing,GCash,10058,2027-01-23,2027-01-25
+389,Customer_389,Kawasaki,R1,Sport,Laguna,Late Return,GCash,4397,2027-01-24,2027-01-26
+390,Customer_390,Honda,Duke 790,Sport,Cebu,Ongoing,Cash,10781,2027-01-25,2027-01-27
+391,Customer_391,Kawasaki,CBR650R,Sport,Cebu,Returned,Cash,5541,2027-01-26,2027-01-28
+392,Customer_392,Suzuki,ZX25R,Scooter,Manila,Ongoing,Credit Card,3538,2027-01-27,2027-01-29
+393,Customer_393,Suzuki,GSXR1000,Sport,Laguna,Returned,Credit Card,12552,2027-01-28,2027-01-30
+394,Customer_394,Kawasaki,R1,Scooter,Cavite,Returned,Cash,5770,2027-01-29,2027-01-31
+395,Customer_395,Suzuki,CBR650R,Sport,Laguna,Late Return,Cash,11546,2027-01-30,2027-02-01
+396,Customer_396,Suzuki,R1,Sport,Manila,Late Return,GCash,6183,2027-01-31,2027-02-02
+397,Customer_397,Suzuki,CBR650R,Sport,Cebu,Returned,Cash,1994,2027-02-01,2027-02-03
+398,Customer_398,Yamaha,CBR650R,Naked,Cebu,Ongoing,Cash,8616,2027-02-02,2027-02-04
+399,Customer_399,KTM,ZX25R,Scooter,Manila,Returned,Credit Card,14925,2027-02-03,2027-02-05
+400,Customer_400,Honda,R1,Scooter,Cavite,Returned,Cash,12874,2027-02-04,2027-02-06
+401,Customer_401,Yamaha,R1,Sport,Cebu,Ongoing,Credit Card,3284,2027-02-05,2027-02-07
+402,Customer_402,Suzuki,GSXR1000,Sport,Davao,Ongoing,Cash,5010,2027-02-06,2027-02-08
+403,Customer_403,Kawasaki,GSXR1000,Naked,Cebu,Ongoing,GCash,5286,2027-02-07,2027-02-09
+404,Customer_404,Suzuki,ZX25R,Naked,Davao,Ongoing,Cash,6766,2027-02-08,2027-02-10
+405,Customer_405,KTM,ZX25R,Naked,Manila,Returned,Cash,13822,2027-02-09,2027-02-11
+406,Customer_406,Suzuki,Duke 790,Scooter,Manila,Returned,Cash,10690,2027-02-10,2027-02-12
+407,Customer_407,Kawasaki,GSXR1000,Scooter,Cebu,Late Return,Credit Card,6928,2027-02-11,2027-02-13
+408,Customer_408,KTM,CBR650R,Scooter,Laguna,Returned,GCash,8181,2027-02-12,2027-02-14
+409,Customer_409,Suzuki,R1,Sport,Davao,Ongoing,Cash,8393,2027-02-13,2027-02-15
+410,Customer_410,KTM,ZX25R,Scooter,Cavite,Late Return,Credit Card,14825,2027-02-14,2027-02-16
+411,Customer_411,Honda,R1,Touring,Cebu,Ongoing,GCash,14161,2027-02-15,2027-02-17
+412,Customer_412,Honda,R1,Touring,Cavite,Returned,Credit Card,11143,2027-02-16,2027-02-18
+413,Customer_413,Suzuki,Duke 790,Naked,Cebu,Late Return,Credit Card,11443,2027-02-17,2027-02-19
+414,Customer_414,KTM,GSXR1000,Scooter,Laguna,Ongoing,GCash,11972,2027-02-18,2027-02-20
+415,Customer_415,Kawasaki,ZX25R,Touring,Laguna,Late Return,Cash,14492,2027-02-19,2027-02-21
+416,Customer_416,Suzuki,R1,Naked,Laguna,Late Return,Credit Card,6158,2027-02-20,2027-02-22
+417,Customer_417,Honda,ZX25R,Scooter,Laguna,Returned,Credit Card,8582,2027-02-21,2027-02-23
+418,Customer_418,Honda,CBR650R,Sport,Manila,Ongoing,Cash,12626,2027-02-22,2027-02-24
+419,Customer_419,Suzuki,Duke 790,Touring,Manila,Late Return,Cash,8369,2027-02-23,2027-02-25
+420,Customer_420,KTM,CBR650R,Sport,Davao,Late Return,GCash,13426,2027-02-24,2027-02-26
+421,Customer_421,Honda,ZX25R,Scooter,Cavite,Ongoing,GCash,9107,2027-02-25,2027-02-27
+422,Customer_422,KTM,ZX25R,Touring,Cebu,Late Return,GCash,9169,2027-02-26,2027-02-28
+423,Customer_423,Honda,GSXR1000,Scooter,Cebu,Late Return,Cash,13038,2027-02-27,2027-03-01
+424,Customer_424,Honda,R1,Sport,Manila,Late Return,Credit Card,11565,2027-02-28,2027-03-02
+425,Customer_425,Yamaha,R1,Touring,Cebu,Ongoing,Credit Card,7719,2027-03-01,2027-03-03
+426,Customer_426,Honda,CBR650R,Sport,Manila,Ongoing,GCash,6034,2027-03-02,2027-03-04
+427,Customer_427,Kawasaki,Duke 790,Scooter,Davao,Ongoing,Cash,13495,2027-03-03,2027-03-05
+428,Customer_428,Suzuki,R1,Scooter,Cavite,Ongoing,Credit Card,7479,2027-03-04,2027-03-06
+429,Customer_429,Suzuki,GSXR1000,Sport,Davao,Returned,GCash,11671,2027-03-05,2027-03-07
+430,Customer_430,KTM,CBR650R,Touring,Laguna,Late Return,Credit Card,10390,2027-03-06,2027-03-08
+431,Customer_431,Honda,CBR650R,Sport,Laguna,Ongoing,Credit Card,2812,2027-03-07,2027-03-09
+432,Customer_432,Kawasaki,GSXR1000,Scooter,Laguna,Late Return,Cash,4462,2027-03-08,2027-03-10
+433,Customer_433,KTM,Duke 790,Sport,Davao,Late Return,Cash,4438,2027-03-09,2027-03-11
+434,Customer_434,Yamaha,GSXR1000,Scooter,Cebu,Returned,Credit Card,14479,2027-03-10,2027-03-12
+435,Customer_435,KTM,Duke 790,Sport,Cavite,Ongoing,GCash,11992,2027-03-11,2027-03-13
+436,Customer_436,KTM,GSXR1000,Touring,Laguna,Ongoing,Cash,4697,2027-03-12,2027-03-14
+437,Customer_437,Honda,GSXR1000,Touring,Laguna,Late Return,Credit Card,6796,2027-03-13,2027-03-15
+438,Customer_438,Yamaha,ZX25R,Sport,Laguna,Ongoing,Cash,8704,2027-03-14,2027-03-16
+439,Customer_439,KTM,CBR650R,Sport,Cavite,Late Return,Cash,7230,2027-03-15,2027-03-17
+440,Customer_440,Kawasaki,GSXR1000,Touring,Laguna,Late Return,Cash,1626,2027-03-16,2027-03-18
+441,Customer_441,Kawasaki,GSXR1000,Scooter,Cavite,Returned,Credit Card,7102,2027-03-17,2027-03-19
+442,Customer_442,Suzuki,R1,Touring,Laguna,Returned,GCash,2691,2027-03-18,2027-03-20
+443,Customer_443,Yamaha,CBR650R,Scooter,Davao,Returned,GCash,4139,2027-03-19,2027-03-21
+444,Customer_444,Yamaha,R1,Sport,Davao,Late Return,GCash,14081,2027-03-20,2027-03-22
+445,Customer_445,Suzuki,CBR650R,Sport,Cavite,Ongoing,Cash,13608,2027-03-21,2027-03-23
+446,Customer_446,KTM,R1,Scooter,Davao,Returned,Credit Card,2866,2027-03-22,2027-03-24
+447,Customer_447,Yamaha,GSXR1000,Sport,Cavite,Ongoing,Cash,10711,2027-03-23,2027-03-25
+448,Customer_448,Kawasaki,GSXR1000,Scooter,Davao,Returned,GCash,7953,2027-03-24,2027-03-26
+449,Customer_449,Kawasaki,ZX25R,Naked,Davao,Returned,GCash,8171,2027-03-25,2027-03-27
+450,Customer_450,Honda,R1,Touring,Cavite,Late Return,Credit Card,8183,2027-03-26,2027-03-28
+451,Customer_451,Yamaha,Duke 790,Naked,Cebu,Returned,Cash,13771,2027-03-27,2027-03-29
+452,Customer_452,KTM,ZX25R,Scooter,Davao,Returned,GCash,14206,2027-03-28,2027-03-30
+453,Customer_453,Suzuki,R1,Touring,Laguna,Late Return,Credit Card,6039,2027-03-29,2027-03-31
+454,Customer_454,Suzuki,R1,Scooter,Cebu,Ongoing,Cash,10376,2027-03-30,2027-04-01
+455,Customer_455,KTM,ZX25R,Touring,Cavite,Returned,Cash,13321,2027-03-31,2027-04-02
+456,Customer_456,Honda,GSXR1000,Touring,Cebu,Late Return,GCash,4387,2027-04-01,2027-04-03
+457,Customer_457,Suzuki,R1,Touring,Manila,Returned,GCash,11154,2027-04-02,2027-04-04
+458,Customer_458,Yamaha,GSXR1000,Touring,Manila,Late Return,Cash,5586,2027-04-03,2027-04-05
+459,Customer_459,Honda,ZX25R,Scooter,Davao,Ongoing,Cash,3761,2027-04-04,2027-04-06
+460,Customer_460,Yamaha,GSXR1000,Touring,Davao,Ongoing,GCash,5680,2027-04-05,2027-04-07
+461,Customer_461,Kawasaki,CBR650R,Touring,Laguna,Late Return,Cash,4341,2027-04-06,2027-04-08
+462,Customer_462,Honda,Duke 790,Naked,Cebu,Late Return,GCash,11459,2027-04-07,2027-04-09
+463,Customer_463,Suzuki,R1,Sport,Manila,Late Return,Cash,13872,2027-04-08,2027-04-10
+464,Customer_464,Honda,Duke 790,Sport,Davao,Ongoing,GCash,7540,2027-04-09,2027-04-11
+465,Customer_465,Honda,GSXR1000,Naked,Cebu,Returned,Credit Card,5060,2027-04-10,2027-04-12
+466,Customer_466,Honda,R1,Naked,Davao,Ongoing,GCash,11804,2027-04-11,2027-04-13
+467,Customer_467,Honda,GSXR1000,Scooter,Davao,Late Return,GCash,6258,2027-04-12,2027-04-14
+468,Customer_468,Yamaha,CBR650R,Scooter,Manila,Late Return,Credit Card,2126,2027-04-13,2027-04-15
+469,Customer_469,Kawasaki,ZX25R,Scooter,Manila,Ongoing,Cash,13851,2027-04-14,2027-04-16
+470,Customer_470,KTM,R1,Naked,Davao,Late Return,Credit Card,13106,2027-04-15,2027-04-17
+471,Customer_471,Honda,CBR650R,Naked,Cavite,Ongoing,GCash,6514,2027-04-16,2027-04-18
+472,Customer_472,Suzuki,CBR650R,Touring,Davao,Late Return,Cash,2875,2027-04-17,2027-04-19
+473,Customer_473,Honda,R1,Scooter,Davao,Returned,Credit Card,2681,2027-04-18,2027-04-20
+474,Customer_474,Suzuki,GSXR1000,Scooter,Laguna,Returned,Cash,7208,2027-04-19,2027-04-21
+475,Customer_475,Yamaha,CBR650R,Scooter,Laguna,Late Return,Cash,1990,2027-04-20,2027-04-22
+476,Customer_476,Suzuki,Duke 790,Sport,Laguna,Ongoing,Credit Card,5229,2027-04-21,2027-04-23
+477,Customer_477,KTM,CBR650R,Touring,Cavite,Returned,Cash,7474,2027-04-22,2027-04-24
+478,Customer_478,Kawasaki,GSXR1000,Scooter,Cavite,Ongoing,Credit Card,5034,2027-04-23,2027-04-25
+479,Customer_479,Suzuki,GSXR1000,Scooter,Davao,Late Return,GCash,4796,2027-04-24,2027-04-26
+480,Customer_480,Suzuki,Duke 790,Scooter,Laguna,Ongoing,Cash,3440,2027-04-25,2027-04-27
+481,Customer_481,Kawasaki,CBR650R,Sport,Cavite,Returned,GCash,14100,2027-04-26,2027-04-28
+482,Customer_482,KTM,GSXR1000,Sport,Manila,Ongoing,GCash,6514,2027-04-27,2027-04-29
+483,Customer_483,Honda,R1,Naked,Davao,Ongoing,Cash,3382,2027-04-28,2027-04-30
+484,Customer_484,Suzuki,ZX25R,Touring,Cebu,Late Return,Credit Card,6408,2027-04-29,2027-05-01
+485,Customer_485,Kawasaki,ZX25R,Naked,Davao,Late Return,Cash,4487,2027-04-30,2027-05-02
+486,Customer_486,Yamaha,ZX25R,Touring,Cebu,Late Return,GCash,7085,2027-05-01,2027-05-03
+487,Customer_487,Kawasaki,CBR650R,Sport,Laguna,Returned,GCash,4659,2027-05-02,2027-05-04
+488,Customer_488,Yamaha,Duke 790,Scooter,Cebu,Returned,Credit Card,14467,2027-05-03,2027-05-05
+489,Customer_489,KTM,GSXR1000,Naked,Laguna,Late Return,Cash,6030,2027-05-04,2027-05-06
+490,Customer_490,Honda,R1,Scooter,Manila,Late Return,GCash,2181,2027-05-05,2027-05-07
+491,Customer_491,Kawasaki,R1,Naked,Cebu,Returned,GCash,6754,2027-05-06,2027-05-08
+492,Customer_492,Suzuki,CBR650R,Sport,Davao,Returned,GCash,2573,2027-05-07,2027-05-09
+493,Customer_493,KTM,ZX25R,Sport,Laguna,Returned,Credit Card,3887,2027-05-08,2027-05-10
+494,Customer_494,Kawasaki,CBR650R,Sport,Davao,Returned,GCash,12086,2027-05-09,2027-05-11
+495,Customer_495,Suzuki,Duke 790,Naked,Cavite,Late Return,GCash,4193,2027-05-10,2027-05-12
+496,Customer_496,Kawasaki,Duke 790,Touring,Laguna,Returned,Cash,11062,2027-05-11,2027-05-13
+497,Customer_497,Yamaha,GSXR1000,Naked,Cebu,Late Return,Cash,14436,2027-05-12,2027-05-14
+498,Customer_498,Kawasaki,GSXR1000,Touring,Laguna,Ongoing,GCash,5840,2027-05-13,2027-05-15
+499,Customer_499,Kawasaki,Duke 790,Naked,Davao,Ongoing,GCash,3656,2027-05-14,2027-05-16
+500,Customer_500,Kawasaki,Duke 790,Naked,Manila,Returned,Cash,9466,2027-05-15,2027-05-17
+501,Customer_501,KTM,Duke 790,Sport,Laguna,Ongoing,Credit Card,4080,2027-05-16,2027-05-18
+502,Customer_502,Kawasaki,CBR650R,Scooter,Cebu,Ongoing,Credit Card,8757,2027-05-17,2027-05-19
+503,Customer_503,Suzuki,Duke 790,Scooter,Cavite,Ongoing,Credit Card,14083,2027-05-18,2027-05-20
+504,Customer_504,Yamaha,R1,Touring,Manila,Returned,Credit Card,3659,2027-05-19,2027-05-21
+505,Customer_505,Yamaha,ZX25R,Scooter,Cavite,Returned,Credit Card,12940,2027-05-20,2027-05-22
+506,Customer_506,Kawasaki,Duke 790,Naked,Laguna,Ongoing,Credit Card,13423,2027-05-21,2027-05-23
+507,Customer_507,KTM,ZX25R,Naked,Davao,Late Return,Credit Card,13521,2027-05-22,2027-05-24
+508,Customer_508,KTM,CBR650R,Sport,Davao,Ongoing,Credit Card,8272,2027-05-23,2027-05-25
+509,Customer_509,Suzuki,ZX25R,Sport,Cebu,Returned,Cash,3127,2027-05-24,2027-05-26
+510,Customer_510,Kawasaki,CBR650R,Scooter,Davao,Returned,Credit Card,13164,2027-05-25,2027-05-27
+511,Customer_511,Yamaha,R1,Touring,Manila,Returned,Credit Card,9719,2027-05-26,2027-05-28
+512,Customer_512,KTM,CBR650R,Scooter,Davao,Ongoing,Credit Card,8580,2027-05-27,2027-05-29
+513,Customer_513,Kawasaki,CBR650R,Scooter,Cebu,Late Return,GCash,3485,2027-05-28,2027-05-30
+514,Customer_514,KTM,GSXR1000,Scooter,Laguna,Returned,Cash,13845,2027-05-29,2027-05-31
+515,Customer_515,KTM,Duke 790,Scooter,Laguna,Returned,Cash,11213,2027-05-30,2027-06-01
+516,Customer_516,Yamaha,Duke 790,Naked,Davao,Ongoing,Cash,9988,2027-05-31,2027-06-02
+517,Customer_517,Honda,R1,Touring,Cavite,Late Return,Credit Card,3681,2027-06-01,2027-06-03
+518,Customer_518,Suzuki,R1,Naked,Laguna,Ongoing,Credit Card,13094,2027-06-02,2027-06-04
+519,Customer_519,Suzuki,Duke 790,Touring,Davao,Returned,GCash,3796,2027-06-03,2027-06-05
+520,Customer_520,Yamaha,GSXR1000,Sport,Cebu,Late Return,Cash,8664,2027-06-04,2027-06-06
+521,Customer_521,KTM,Duke 790,Scooter,Davao,Late Return,Credit Card,4097,2027-06-05,2027-06-07
+522,Customer_522,Kawasaki,GSXR1000,Naked,Laguna,Returned,Cash,2401,2027-06-06,2027-06-08
+523,Customer_523,KTM,R1,Touring,Cebu,Late Return,GCash,7560,2027-06-07,2027-06-09
+524,Customer_524,Yamaha,ZX25R,Sport,Davao,Late Return,GCash,10790,2027-06-08,2027-06-10
+525,Customer_525,Suzuki,R1,Sport,Manila,Ongoing,GCash,3177,2027-06-09,2027-06-11
+526,Customer_526,KTM,R1,Scooter,Cebu,Returned,Cash,4381,2027-06-10,2027-06-12
+527,Customer_527,Suzuki,CBR650R,Touring,Manila,Returned,Credit Card,14979,2027-06-11,2027-06-13
+528,Customer_528,Kawasaki,CBR650R,Naked,Cavite,Returned,Credit Card,14558,2027-06-12,2027-06-14
+529,Customer_529,Suzuki,CBR650R,Scooter,Cebu,Returned,GCash,7122,2027-06-13,2027-06-15
+530,Customer_530,Suzuki,CBR650R,Naked,Manila,Returned,Credit Card,9552,2027-06-14,2027-06-16
+531,Customer_531,Honda,GSXR1000,Sport,Laguna,Late Return,GCash,2878,2027-06-15,2027-06-17
+532,Customer_532,Honda,Duke 790,Naked,Laguna,Ongoing,Cash,2748,2027-06-16,2027-06-18
+533,Customer_533,Honda,ZX25R,Naked,Cavite,Returned,GCash,13427,2027-06-17,2027-06-19
+534,Customer_534,Suzuki,R1,Scooter,Cebu,Ongoing,Cash,7150,2027-06-18,2027-06-20
+535,Customer_535,Yamaha,GSXR1000,Naked,Cebu,Ongoing,GCash,13933,2027-06-19,2027-06-21
+536,Customer_536,Suzuki,ZX25R,Scooter,Cebu,Late Return,Credit Card,7579,2027-06-20,2027-06-22
+537,Customer_537,Yamaha,GSXR1000,Sport,Cavite,Returned,Credit Card,10956,2027-06-21,2027-06-23
+538,Customer_538,Yamaha,GSXR1000,Scooter,Cebu,Late Return,GCash,11599,2027-06-22,2027-06-24
+539,Customer_539,Honda,R1,Scooter,Laguna,Returned,Credit Card,8536,2027-06-23,2027-06-25
+540,Customer_540,KTM,Duke 790,Touring,Manila,Late Return,Credit Card,7987,2027-06-24,2027-06-26
+541,Customer_541,Kawasaki,CBR650R,Naked,Laguna,Ongoing,Credit Card,2558,2027-06-25,2027-06-27
+542,Customer_542,Honda,Duke 790,Sport,Laguna,Returned,Cash,12441,2027-06-26,2027-06-28
+543,Customer_543,Honda,R1,Scooter,Manila,Ongoing,Credit Card,3548,2027-06-27,2027-06-29
+544,Customer_544,KTM,R1,Sport,Laguna,Ongoing,Cash,7615,2027-06-28,2027-06-30
+545,Customer_545,Kawasaki,R1,Touring,Cavite,Late Return,GCash,5748,2027-06-29,2027-07-01
+546,Customer_546,Suzuki,ZX25R,Naked,Manila,Returned,Credit Card,3976,2027-06-30,2027-07-02
+547,Customer_547,Suzuki,Duke 790,Scooter,Laguna,Ongoing,Credit Card,13708,2027-07-01,2027-07-03
+548,Customer_548,Honda,Duke 790,Naked,Davao,Late Return,Credit Card,6103,2027-07-02,2027-07-04
+549,Customer_549,Kawasaki,GSXR1000,Touring,Laguna,Returned,GCash,12889,2027-07-03,2027-07-05
+550,Customer_550,Honda,GSXR1000,Touring,Cavite,Returned,Cash,14278,2027-07-04,2027-07-06
+551,Customer_551,Yamaha,GSXR1000,Sport,Cebu,Ongoing,Cash,5053,2027-07-05,2027-07-07
+552,Customer_552,Honda,R1,Scooter,Laguna,Returned,Credit Card,14132,2027-07-06,2027-07-08
+553,Customer_553,Honda,Duke 790,Sport,Cebu,Ongoing,GCash,11453,2027-07-07,2027-07-09
+554,Customer_554,Suzuki,R1,Touring,Davao,Returned,GCash,1720,2027-07-08,2027-07-10
+555,Customer_555,Suzuki,ZX25R,Naked,Laguna,Late Return,GCash,6318,2027-07-09,2027-07-11
+556,Customer_556,Suzuki,GSXR1000,Sport,Manila,Ongoing,GCash,8692,2027-07-10,2027-07-12
+557,Customer_557,Yamaha,R1,Sport,Cebu,Ongoing,GCash,6123,2027-07-11,2027-07-13
+558,Customer_558,Suzuki,R1,Naked,Davao,Returned,Cash,8849,2027-07-12,2027-07-14
+559,Customer_559,Kawasaki,ZX25R,Sport,Manila,Returned,Cash,7118,2027-07-13,2027-07-15
+560,Customer_560,KTM,CBR650R,Naked,Manila,Ongoing,Cash,12580,2027-07-14,2027-07-16
+561,Customer_561,Kawasaki,Duke 790,Scooter,Manila,Returned,Credit Card,11356,2027-07-15,2027-07-17
+562,Customer_562,Kawasaki,CBR650R,Naked,Manila,Late Return,GCash,8709,2027-07-16,2027-07-18
+563,Customer_563,Suzuki,GSXR1000,Scooter,Laguna,Returned,Credit Card,13678,2027-07-17,2027-07-19
+564,Customer_564,KTM,R1,Naked,Laguna,Late Return,GCash,6076,2027-07-18,2027-07-20
+565,Customer_565,KTM,ZX25R,Touring,Laguna,Late Return,Cash,12669,2027-07-19,2027-07-21
+566,Customer_566,KTM,ZX25R,Touring,Davao,Late Return,Credit Card,3371,2027-07-20,2027-07-22
+567,Customer_567,Yamaha,Duke 790,Scooter,Davao,Late Return,Cash,9415,2027-07-21,2027-07-23
+568,Customer_568,Suzuki,CBR650R,Scooter,Davao,Late Return,GCash,2962,2027-07-22,2027-07-24
+569,Customer_569,KTM,Duke 790,Touring,Cavite,Returned,GCash,7021,2027-07-23,2027-07-25
+570,Customer_570,Yamaha,R1,Scooter,Davao,Late Return,GCash,10036,2027-07-24,2027-07-26
+571,Customer_571,Honda,Duke 790,Naked,Laguna,Returned,Cash,9736,2027-07-25,2027-07-27
+572,Customer_572,Honda,ZX25R,Naked,Laguna,Late Return,GCash,9313,2027-07-26,2027-07-28
+573,Customer_573,Yamaha,ZX25R,Touring,Cavite,Ongoing,Cash,3568,2027-07-27,2027-07-29
+574,Customer_574,Yamaha,GSXR1000,Sport,Cavite,Late Return,Credit Card,7253,2027-07-28,2027-07-30
+575,Customer_575,Suzuki,GSXR1000,Naked,Davao,Ongoing,GCash,8737,2027-07-29,2027-07-31
+576,Customer_576,Suzuki,R1,Scooter,Cebu,Late Return,GCash,8516,2027-07-30,2027-08-01
+577,Customer_577,Honda,CBR650R,Sport,Cavite,Late Return,GCash,7691,2027-07-31,2027-08-02
+578,Customer_578,KTM,Duke 790,Sport,Manila,Late Return,Credit Card,3014,2027-08-01,2027-08-03
+579,Customer_579,Honda,R1,Naked,Laguna,Ongoing,GCash,4098,2027-08-02,2027-08-04
+580,Customer_580,KTM,GSXR1000,Naked,Manila,Ongoing,Cash,2501,2027-08-03,2027-08-05
+581,Customer_581,KTM,Duke 790,Sport,Laguna,Late Return,Cash,2533,2027-08-04,2027-08-06
+582,Customer_582,Suzuki,GSXR1000,Sport,Laguna,Returned,GCash,11732,2027-08-05,2027-08-07
+583,Customer_583,Kawasaki,Duke 790,Touring,Cavite,Late Return,GCash,8399,2027-08-06,2027-08-08
+584,Customer_584,Kawasaki,CBR650R,Scooter,Cavite,Ongoing,Credit Card,9965,2027-08-07,2027-08-09
+585,Customer_585,Yamaha,R1,Touring,Manila,Late Return,Credit Card,6551,2027-08-08,2027-08-10
+586,Customer_586,Suzuki,Duke 790,Naked,Laguna,Ongoing,Credit Card,12339,2027-08-09,2027-08-11
+587,Customer_587,KTM,ZX25R,Touring,Manila,Ongoing,GCash,11471,2027-08-10,2027-08-12
+588,Customer_588,Kawasaki,ZX25R,Touring,Cebu,Ongoing,Credit Card,5976,2027-08-11,2027-08-13
+589,Customer_589,KTM,Duke 790,Touring,Manila,Late Return,Credit Card,1978,2027-08-12,2027-08-14
+590,Customer_590,Kawasaki,Duke 790,Touring,Davao,Ongoing,Cash,2015,2027-08-13,2027-08-15
+591,Customer_591,Kawasaki,Duke 790,Scooter,Manila,Ongoing,Credit Card,13978,2027-08-14,2027-08-16
+592,Customer_592,Kawasaki,ZX25R,Scooter,Davao,Late Return,Cash,2691,2027-08-15,2027-08-17
+593,Customer_593,Suzuki,ZX25R,Sport,Davao,Ongoing,Cash,12360,2027-08-16,2027-08-18
+594,Customer_594,Honda,Duke 790,Naked,Davao,Late Return,Credit Card,14948,2027-08-17,2027-08-19
+595,Customer_595,KTM,GSXR1000,Touring,Cebu,Ongoing,Cash,7797,2027-08-18,2027-08-20
+596,Customer_596,Suzuki,GSXR1000,Sport,Manila,Returned,GCash,11103,2027-08-19,2027-08-21
+597,Customer_597,Suzuki,CBR650R,Sport,Manila,Returned,GCash,12972,2027-08-20,2027-08-22
+598,Customer_598,Suzuki,R1,Sport,Cebu,Ongoing,Credit Card,1771,2027-08-21,2027-08-23
+599,Customer_599,Suzuki,GSXR1000,Scooter,Laguna,Returned,GCash,9834,2027-08-22,2027-08-24
+600,Customer_600,Suzuki,ZX25R,Touring,Cavite,Late Return,Cash,9278,2027-08-23,2027-08-25
+601,Customer_601,Yamaha,GSXR1000,Touring,Manila,Returned,GCash,7508,2027-08-24,2027-08-26
+602,Customer_602,KTM,CBR650R,Naked,Cavite,Ongoing,Credit Card,9487,2027-08-25,2027-08-27
+603,Customer_603,Suzuki,CBR650R,Touring,Cebu,Ongoing,Credit Card,14880,2027-08-26,2027-08-28
+604,Customer_604,KTM,R1,Touring,Laguna,Late Return,Cash,4832,2027-08-27,2027-08-29
+605,Customer_605,Yamaha,GSXR1000,Sport,Laguna,Ongoing,Credit Card,2287,2027-08-28,2027-08-30
+606,Customer_606,Yamaha,ZX25R,Naked,Laguna,Late Return,GCash,7722,2027-08-29,2027-08-31
+607,Customer_607,KTM,ZX25R,Touring,Cebu,Returned,Credit Card,11373,2027-08-30,2027-09-01
+608,Customer_608,Kawasaki,Duke 790,Scooter,Davao,Returned,Cash,2122,2027-08-31,2027-09-02
+609,Customer_609,Honda,ZX25R,Touring,Davao,Late Return,Credit Card,5341,2027-09-01,2027-09-03
+610,Customer_610,Kawasaki,R1,Sport,Cavite,Late Return,GCash,5176,2027-09-02,2027-09-04
+611,Customer_611,Kawasaki,R1,Scooter,Davao,Ongoing,Cash,4072,2027-09-03,2027-09-05
+612,Customer_612,Kawasaki,ZX25R,Sport,Davao,Returned,GCash,8415,2027-09-04,2027-09-06
+613,Customer_613,Suzuki,ZX25R,Touring,Laguna,Late Return,Cash,6533,2027-09-05,2027-09-07
+614,Customer_614,Yamaha,Duke 790,Scooter,Laguna,Returned,Credit Card,9288,2027-09-06,2027-09-08
+615,Customer_615,Kawasaki,ZX25R,Naked,Cavite,Late Return,Cash,12952,2027-09-07,2027-09-09
+616,Customer_616,Yamaha,Duke 790,Naked,Manila,Returned,Cash,6714,2027-09-08,2027-09-10
+617,Customer_617,KTM,Duke 790,Scooter,Cavite,Ongoing,Credit Card,6212,2027-09-09,2027-09-11
+618,Customer_618,Honda,ZX25R,Scooter,Cavite,Returned,GCash,14819,2027-09-10,2027-09-12
+619,Customer_619,KTM,CBR650R,Sport,Cebu,Returned,Credit Card,1566,2027-09-11,2027-09-13
+620,Customer_620,KTM,CBR650R,Scooter,Cebu,Returned,Cash,13978,2027-09-12,2027-09-14
+621,Customer_621,Suzuki,Duke 790,Sport,Cavite,Returned,Credit Card,9033,2027-09-13,2027-09-15
+622,Customer_622,Honda,ZX25R,Touring,Cavite,Returned,Cash,6116,2027-09-14,2027-09-16
+623,Customer_623,KTM,CBR650R,Sport,Cavite,Ongoing,Credit Card,14777,2027-09-15,2027-09-17
+624,Customer_624,KTM,ZX25R,Scooter,Davao,Late Return,Credit Card,2640,2027-09-16,2027-09-18
+625,Customer_625,Honda,ZX25R,Scooter,Cebu,Returned,GCash,12006,2027-09-17,2027-09-19
+626,Customer_626,Honda,ZX25R,Touring,Cavite,Ongoing,Cash,7230,2027-09-18,2027-09-20
+627,Customer_627,KTM,GSXR1000,Scooter,Laguna,Returned,GCash,12224,2027-09-19,2027-09-21
+628,Customer_628,Honda,ZX25R,Scooter,Laguna,Returned,Cash,13272,2027-09-20,2027-09-22
+629,Customer_629,KTM,GSXR1000,Naked,Davao,Late Return,Credit Card,8965,2027-09-21,2027-09-23
+630,Customer_630,KTM,Duke 790,Naked,Davao,Returned,Cash,10879,2027-09-22,2027-09-24
+631,Customer_631,Suzuki,CBR650R,Touring,Manila,Ongoing,GCash,5971,2027-09-23,2027-09-25
+632,Customer_632,Kawasaki,CBR650R,Sport,Manila,Ongoing,GCash,14440,2027-09-24,2027-09-26
+633,Customer_633,KTM,CBR650R,Naked,Manila,Late Return,GCash,4839,2027-09-25,2027-09-27
+634,Customer_634,Yamaha,CBR650R,Sport,Davao,Returned,Cash,2048,2027-09-26,2027-09-28
+635,Customer_635,Kawasaki,CBR650R,Scooter,Davao,Ongoing,GCash,14885,2027-09-27,2027-09-29
+636,Customer_636,Kawasaki,CBR650R,Naked,Davao,Returned,GCash,9175,2027-09-28,2027-09-30
+637,Customer_637,Kawasaki,CBR650R,Touring,Laguna,Returned,GCash,13779,2027-09-29,2027-10-01
+638,Customer_638,Suzuki,Duke 790,Touring,Davao,Returned,Credit Card,9764,2027-09-30,2027-10-02
+639,Customer_639,KTM,ZX25R,Touring,Laguna,Late Return,Credit Card,1698,2027-10-01,2027-10-03
+640,Customer_640,Suzuki,R1,Naked,Manila,Returned,Cash,12893,2027-10-02,2027-10-04
+641,Customer_641,KTM,GSXR1000,Sport,Manila,Ongoing,Cash,11473,2027-10-03,2027-10-05
+642,Customer_642,Suzuki,R1,Scooter,Manila,Returned,GCash,2071,2027-10-04,2027-10-06
+643,Customer_643,Suzuki,R1,Sport,Cavite,Ongoing,Credit Card,2290,2027-10-05,2027-10-07
+644,Customer_644,Yamaha,ZX25R,Sport,Cavite,Returned,GCash,11330,2027-10-06,2027-10-08
+645,Customer_645,Suzuki,ZX25R,Scooter,Cebu,Ongoing,GCash,11523,2027-10-07,2027-10-09
+646,Customer_646,Honda,ZX25R,Scooter,Cebu,Ongoing,Credit Card,11547,2027-10-08,2027-10-10
+647,Customer_647,Yamaha,CBR650R,Naked,Cebu,Returned,Credit Card,2674,2027-10-09,2027-10-11
+648,Customer_648,Suzuki,Duke 790,Naked,Cavite,Returned,Credit Card,13432,2027-10-10,2027-10-12
+649,Customer_649,Kawasaki,CBR650R,Naked,Cavite,Ongoing,Cash,12969,2027-10-11,2027-10-13
+650,Customer_650,Honda,Duke 790,Naked,Cebu,Late Return,Cash,1678,2027-10-12,2027-10-14
+651,Customer_651,Honda,Duke 790,Naked,Cebu,Returned,GCash,3744,2027-10-13,2027-10-15
+652,Customer_652,Honda,R1,Scooter,Davao,Late Return,Cash,5586,2027-10-14,2027-10-16
+653,Customer_653,Yamaha,R1,Sport,Cebu,Returned,Credit Card,2234,2027-10-15,2027-10-17
+654,Customer_654,Suzuki,Duke 790,Naked,Davao,Returned,Credit Card,7732,2027-10-16,2027-10-18
+655,Customer_655,Suzuki,Duke 790,Naked,Laguna,Returned,Cash,2298,2027-10-17,2027-10-19
+656,Customer_656,Kawasaki,CBR650R,Sport,Cavite,Returned,GCash,9101,2027-10-18,2027-10-20
+657,Customer_657,Kawasaki,CBR650R,Naked,Cebu,Late Return,GCash,10479,2027-10-19,2027-10-21
+658,Customer_658,Honda,R1,Sport,Cavite,Returned,Cash,4295,2027-10-20,2027-10-22
+659,Customer_659,Kawasaki,ZX25R,Sport,Cavite,Ongoing,GCash,13996,2027-10-21,2027-10-23
+660,Customer_660,Yamaha,Duke 790,Scooter,Cavite,Ongoing,GCash,6088,2027-10-22,2027-10-24
+661,Customer_661,Suzuki,CBR650R,Touring,Laguna,Late Return,GCash,8797,2027-10-23,2027-10-25
+662,Customer_662,Honda,R1,Scooter,Manila,Returned,Credit Card,4584,2027-10-24,2027-10-26
+663,Customer_663,Kawasaki,CBR650R,Touring,Cebu,Ongoing,Credit Card,12610,2027-10-25,2027-10-27
+664,Customer_664,Yamaha,Duke 790,Touring,Manila,Late Return,Cash,2231,2027-10-26,2027-10-28
+665,Customer_665,Yamaha,Duke 790,Touring,Manila,Returned,Credit Card,2629,2027-10-27,2027-10-29
+666,Customer_666,Kawasaki,GSXR1000,Naked,Manila,Ongoing,GCash,13138,2027-10-28,2027-10-30
+667,Customer_667,Suzuki,ZX25R,Scooter,Cavite,Ongoing,Credit Card,3105,2027-10-29,2027-10-31
+668,Customer_668,Kawasaki,GSXR1000,Touring,Davao,Late Return,Cash,13470,2027-10-30,2027-11-01
+669,Customer_669,Honda,R1,Sport,Cavite,Returned,Credit Card,12437,2027-10-31,2027-11-02
+670,Customer_670,Kawasaki,CBR650R,Naked,Cavite,Returned,GCash,12862,2027-11-01,2027-11-03
+671,Customer_671,Yamaha,R1,Scooter,Manila,Ongoing,GCash,14381,2027-11-02,2027-11-04
+672,Customer_672,Kawasaki,Duke 790,Touring,Cavite,Ongoing,Cash,4433,2027-11-03,2027-11-05
+673,Customer_673,Suzuki,GSXR1000,Sport,Manila,Ongoing,Credit Card,10907,2027-11-04,2027-11-06
+674,Customer_674,KTM,GSXR1000,Scooter,Davao,Returned,Credit Card,10016,2027-11-05,2027-11-07
+675,Customer_675,Kawasaki,GSXR1000,Scooter,Cebu,Late Return,Credit Card,6574,2027-11-06,2027-11-08
+676,Customer_676,Suzuki,R1,Naked,Manila,Late Return,GCash,11542,2027-11-07,2027-11-09
+677,Customer_677,Suzuki,Duke 790,Scooter,Davao,Returned,Cash,8599,2027-11-08,2027-11-10
+678,Customer_678,Yamaha,CBR650R,Naked,Cebu,Late Return,Credit Card,2990,2027-11-09,2027-11-11
+679,Customer_679,Suzuki,CBR650R,Touring,Laguna,Ongoing,GCash,2393,2027-11-10,2027-11-12
+680,Customer_680,Suzuki,R1,Naked,Manila,Late Return,GCash,2890,2027-11-11,2027-11-13
+681,Customer_681,Suzuki,GSXR1000,Sport,Manila,Late Return,GCash,4889,2027-11-12,2027-11-14
+682,Customer_682,Suzuki,ZX25R,Naked,Laguna,Late Return,Credit Card,5739,2027-11-13,2027-11-15
+683,Customer_683,Honda,R1,Sport,Laguna,Ongoing,Credit Card,5979,2027-11-14,2027-11-16
+684,Customer_684,Honda,R1,Naked,Manila,Returned,Credit Card,3763,2027-11-15,2027-11-17
+685,Customer_685,Yamaha,Duke 790,Scooter,Laguna,Ongoing,Credit Card,4932,2027-11-16,2027-11-18
+686,Customer_686,Kawasaki,CBR650R,Touring,Cavite,Returned,Credit Card,3871,2027-11-17,2027-11-19
+687,Customer_687,Suzuki,R1,Sport,Cebu,Returned,Credit Card,12778,2027-11-18,2027-11-20
+688,Customer_688,Kawasaki,R1,Naked,Cebu,Returned,Credit Card,5812,2027-11-19,2027-11-21
+689,Customer_689,Kawasaki,GSXR1000,Naked,Cebu,Late Return,Credit Card,3015,2027-11-20,2027-11-22
+690,Customer_690,Yamaha,GSXR1000,Naked,Cavite,Late Return,Credit Card,7826,2027-11-21,2027-11-23
+691,Customer_691,Suzuki,ZX25R,Scooter,Laguna,Returned,GCash,8588,2027-11-22,2027-11-24
+692,Customer_692,Suzuki,Duke 790,Scooter,Davao,Returned,Credit Card,7086,2027-11-23,2027-11-25
+693,Customer_693,KTM,ZX25R,Sport,Laguna,Late Return,Cash,4417,2027-11-24,2027-11-26
+694,Customer_694,Kawasaki,GSXR1000,Sport,Manila,Ongoing,GCash,7231,2027-11-25,2027-11-27
+695,Customer_695,Kawasaki,CBR650R,Scooter,Cebu,Returned,Credit Card,9186,2027-11-26,2027-11-28
+696,Customer_696,Honda,GSXR1000,Sport,Laguna,Ongoing,Cash,12044,2027-11-27,2027-11-29
+697,Customer_697,KTM,Duke 790,Touring,Davao,Late Return,Credit Card,2667,2027-11-28,2027-11-30
+698,Customer_698,Honda,GSXR1000,Touring,Manila,Returned,Cash,9802,2027-11-29,2027-12-01
+699,Customer_699,Honda,Duke 790,Scooter,Cavite,Ongoing,Cash,6609,2027-11-30,2027-12-02
+700,Customer_700,Honda,Duke 790,Sport,Cavite,Ongoing,Cash,5827,2027-12-01,2027-12-03
+701,Customer_701,Yamaha,Duke 790,Naked,Davao,Ongoing,Cash,7310,2027-12-02,2027-12-04
+702,Customer_702,Yamaha,Duke 790,Touring,Manila,Late Return,GCash,5155,2027-12-03,2027-12-05
+703,Customer_703,Honda,Duke 790,Scooter,Cebu,Late Return,GCash,5293,2027-12-04,2027-12-06
+704,Customer_704,KTM,CBR650R,Sport,Laguna,Ongoing,Cash,11447,2027-12-05,2027-12-07
+705,Customer_705,Kawasaki,ZX25R,Scooter,Manila,Ongoing,Credit Card,8238,2027-12-06,2027-12-08
+706,Customer_706,KTM,R1,Naked,Cavite,Late Return,Cash,3077,2027-12-07,2027-12-09
+707,Customer_707,Suzuki,ZX25R,Touring,Davao,Ongoing,GCash,10988,2027-12-08,2027-12-10
+708,Customer_708,Yamaha,Duke 790,Scooter,Davao,Ongoing,Credit Card,13466,2027-12-09,2027-12-11
+709,Customer_709,Kawasaki,CBR650R,Scooter,Laguna,Late Return,GCash,3720,2027-12-10,2027-12-12
+710,Customer_710,Kawasaki,GSXR1000,Scooter,Davao,Ongoing,GCash,10664,2027-12-11,2027-12-13
+711,Customer_711,Suzuki,CBR650R,Naked,Davao,Ongoing,Credit Card,2530,2027-12-12,2027-12-14
+712,Customer_712,Suzuki,Duke 790,Scooter,Manila,Ongoing,Cash,12285,2027-12-13,2027-12-15
+713,Customer_713,Honda,CBR650R,Naked,Cebu,Late Return,Cash,8191,2027-12-14,2027-12-16
+714,Customer_714,Yamaha,CBR650R,Naked,Laguna,Ongoing,Cash,5492,2027-12-15,2027-12-17
+715,Customer_715,Yamaha,Duke 790,Naked,Manila,Late Return,Cash,14305,2027-12-16,2027-12-18
+716,Customer_716,KTM,CBR650R,Touring,Cebu,Late Return,Credit Card,2413,2027-12-17,2027-12-19
+717,Customer_717,Honda,R1,Touring,Manila,Returned,Credit Card,7858,2027-12-18,2027-12-20
+718,Customer_718,Honda,R1,Scooter,Manila,Returned,Credit Card,3681,2027-12-19,2027-12-21
+719,Customer_719,Honda,CBR650R,Scooter,Davao,Ongoing,GCash,4697,2027-12-20,2027-12-22
+720,Customer_720,Honda,GSXR1000,Touring,Cebu,Late Return,Credit Card,7540,2027-12-21,2027-12-23
+721,Customer_721,Yamaha,Duke 790,Sport,Laguna,Returned,Cash,2962,2027-12-22,2027-12-24
+722,Customer_722,Yamaha,R1,Touring,Laguna,Ongoing,GCash,12070,2027-12-23,2027-12-25
+723,Customer_723,Honda,GSXR1000,Naked,Cebu,Returned,Cash,13146,2027-12-24,2027-12-26
+724,Customer_724,KTM,CBR650R,Touring,Davao,Returned,Cash,8537,2027-12-25,2027-12-27
+725,Customer_725,Kawasaki,GSXR1000,Naked,Cavite,Late Return,Credit Card,13245,2027-12-26,2027-12-28
+726,Customer_726,Kawasaki,ZX25R,Scooter,Manila,Late Return,Credit Card,10999,2027-12-27,2027-12-29
+727,Customer_727,KTM,R1,Sport,Davao,Returned,Cash,6494,2027-12-28,2027-12-30
+728,Customer_728,Honda,CBR650R,Scooter,Cebu,Returned,Cash,14886,2027-12-29,2027-12-31
+729,Customer_729,Yamaha,Duke 790,Naked,Manila,Late Return,GCash,10881,2027-12-30,2028-01-01
+730,Customer_730,Kawasaki,CBR650R,Naked,Laguna,Ongoing,Credit Card,6808,2027-12-31,2028-01-02
+731,Customer_731,Suzuki,Duke 790,Naked,Cavite,Late Return,GCash,7721,2028-01-01,2028-01-03
+732,Customer_732,Suzuki,CBR650R,Sport,Laguna,Returned,GCash,8590,2028-01-02,2028-01-04
+733,Customer_733,KTM,GSXR1000,Touring,Cebu,Ongoing,GCash,9269,2028-01-03,2028-01-05
+734,Customer_734,Honda,GSXR1000,Scooter,Manila,Returned,Cash,2187,2028-01-04,2028-01-06
+735,Customer_735,Kawasaki,GSXR1000,Scooter,Cebu,Ongoing,GCash,6161,2028-01-05,2028-01-07
+736,Customer_736,Honda,ZX25R,Touring,Manila,Returned,GCash,10899,2028-01-06,2028-01-08
+737,Customer_737,Kawasaki,Duke 790,Scooter,Davao,Ongoing,Cash,3394,2028-01-07,2028-01-09
+738,Customer_738,KTM,GSXR1000,Sport,Cavite,Ongoing,Credit Card,8889,2028-01-08,2028-01-10
+739,Customer_739,KTM,ZX25R,Scooter,Davao,Returned,Credit Card,6422,2028-01-09,2028-01-11
+740,Customer_740,Suzuki,Duke 790,Naked,Davao,Ongoing,GCash,7822,2028-01-10,2028-01-12
+741,Customer_741,Honda,CBR650R,Touring,Cebu,Late Return,Cash,11503,2028-01-11,2028-01-13
+742,Customer_742,Suzuki,ZX25R,Sport,Cavite,Returned,Credit Card,4683,2028-01-12,2028-01-14
+743,Customer_743,Honda,R1,Touring,Manila,Late Return,GCash,5297,2028-01-13,2028-01-15
+744,Customer_744,Suzuki,ZX25R,Sport,Manila,Returned,GCash,6678,2028-01-14,2028-01-16
+745,Customer_745,Yamaha,ZX25R,Naked,Laguna,Ongoing,Cash,11336,2028-01-15,2028-01-17
+746,Customer_746,Yamaha,Duke 790,Touring,Manila,Ongoing,GCash,5468,2028-01-16,2028-01-18
+747,Customer_747,Yamaha,CBR650R,Scooter,Cebu,Ongoing,Credit Card,4216,2028-01-17,2028-01-19
+748,Customer_748,Yamaha,R1,Sport,Davao,Returned,Cash,1690,2028-01-18,2028-01-20
+749,Customer_749,Kawasaki,GSXR1000,Touring,Davao,Late Return,Credit Card,2835,2028-01-19,2028-01-21
+750,Customer_750,Yamaha,GSXR1000,Scooter,Davao,Late Return,Credit Card,9681,2028-01-20,2028-01-22
+751,Customer_751,KTM,ZX25R,Touring,Cavite,Returned,Credit Card,14495,2028-01-21,2028-01-23
+752,Customer_752,KTM,Duke 790,Touring,Manila,Returned,GCash,12798,2028-01-22,2028-01-24
+753,Customer_753,Kawasaki,Duke 790,Touring,Cebu,Late Return,GCash,1878,2028-01-23,2028-01-25
+754,Customer_754,Yamaha,GSXR1000,Sport,Cavite,Late Return,Credit Card,14174,2028-01-24,2028-01-26
+755,Customer_755,Yamaha,R1,Scooter,Laguna,Late Return,Credit Card,5329,2028-01-25,2028-01-27
+756,Customer_756,Yamaha,CBR650R,Naked,Cebu,Late Return,Cash,7880,2028-01-26,2028-01-28
+757,Customer_757,Suzuki,R1,Sport,Cebu,Returned,Cash,2115,2028-01-27,2028-01-29
+758,Customer_758,Honda,CBR650R,Sport,Cebu,Returned,GCash,3830,2028-01-28,2028-01-30
+759,Customer_759,Suzuki,GSXR1000,Sport,Davao,Ongoing,GCash,3254,2028-01-29,2028-01-31
+760,Customer_760,Honda,CBR650R,Naked,Cebu,Late Return,Cash,1963,2028-01-30,2028-02-01
+761,Customer_761,Yamaha,Duke 790,Scooter,Manila,Ongoing,Credit Card,10658,2028-01-31,2028-02-02
+762,Customer_762,Yamaha,ZX25R,Scooter,Cebu,Returned,GCash,5767,2028-02-01,2028-02-03
+763,Customer_763,Suzuki,ZX25R,Scooter,Davao,Returned,Credit Card,4658,2028-02-02,2028-02-04
+764,Customer_764,Suzuki,GSXR1000,Touring,Cebu,Ongoing,Cash,5124,2028-02-03,2028-02-05
+765,Customer_765,Honda,Duke 790,Touring,Laguna,Late Return,GCash,14934,2028-02-04,2028-02-06
+766,Customer_766,KTM,R1,Touring,Laguna,Late Return,GCash,6438,2028-02-05,2028-02-07
+767,Customer_767,Honda,Duke 790,Naked,Davao,Late Return,Cash,6917,2028-02-06,2028-02-08
+768,Customer_768,Suzuki,ZX25R,Touring,Manila,Late Return,GCash,7504,2028-02-07,2028-02-09
+769,Customer_769,Suzuki,ZX25R,Naked,Manila,Ongoing,Cash,10381,2028-02-08,2028-02-10
+770,Customer_770,Kawasaki,Duke 790,Scooter,Cavite,Ongoing,GCash,12314,2028-02-09,2028-02-11
+771,Customer_771,Suzuki,Duke 790,Touring,Davao,Returned,Cash,7103,2028-02-10,2028-02-12
+772,Customer_772,Kawasaki,ZX25R,Touring,Cebu,Late Return,GCash,3712,2028-02-11,2028-02-13
+773,Customer_773,KTM,R1,Sport,Davao,Late Return,Credit Card,7620,2028-02-12,2028-02-14
+774,Customer_774,Honda,GSXR1000,Naked,Cavite,Late Return,Credit Card,7318,2028-02-13,2028-02-15
+775,Customer_775,Honda,GSXR1000,Scooter,Davao,Ongoing,Credit Card,1882,2028-02-14,2028-02-16
+776,Customer_776,Kawasaki,Duke 790,Sport,Davao,Late Return,GCash,3756,2028-02-15,2028-02-17
+777,Customer_777,Honda,GSXR1000,Sport,Cavite,Ongoing,GCash,13502,2028-02-16,2028-02-18
+778,Customer_778,Suzuki,ZX25R,Scooter,Manila,Late Return,Credit Card,13195,2028-02-17,2028-02-19
+779,Customer_779,Yamaha,ZX25R,Sport,Cebu,Late Return,Credit Card,2912,2028-02-18,2028-02-20
+780,Customer_780,Kawasaki,Duke 790,Naked,Cavite,Returned,Cash,11275,2028-02-19,2028-02-21
+781,Customer_781,Honda,Duke 790,Naked,Laguna,Late Return,Cash,7646,2028-02-20,2028-02-22
+782,Customer_782,Kawasaki,Duke 790,Touring,Manila,Late Return,Cash,1871,2028-02-21,2028-02-23
+783,Customer_783,Kawasaki,R1,Sport,Laguna,Returned,Credit Card,7306,2028-02-22,2028-02-24
+784,Customer_784,Yamaha,GSXR1000,Touring,Manila,Ongoing,Credit Card,7065,2028-02-23,2028-02-25
+785,Customer_785,Suzuki,Duke 790,Sport,Cebu,Ongoing,Credit Card,10302,2028-02-24,2028-02-26
+786,Customer_786,Kawasaki,CBR650R,Naked,Cebu,Late Return,Cash,9807,2028-02-25,2028-02-27
+787,Customer_787,Honda,CBR650R,Naked,Davao,Ongoing,GCash,8937,2028-02-26,2028-02-28
+788,Customer_788,KTM,ZX25R,Naked,Laguna,Late Return,Credit Card,1946,2028-02-27,2028-02-29
+789,Customer_789,Kawasaki,GSXR1000,Sport,Manila,Returned,GCash,2891,2028-02-28,2028-03-01
+790,Customer_790,Kawasaki,Duke 790,Naked,Cebu,Returned,GCash,13016,2028-02-29,2028-03-02
+791,Customer_791,Yamaha,CBR650R,Sport,Cavite,Late Return,GCash,2840,2028-03-01,2028-03-03
+792,Customer_792,Suzuki,GSXR1000,Touring,Cebu,Returned,Cash,14202,2028-03-02,2028-03-04
+793,Customer_793,KTM,ZX25R,Sport,Cavite,Returned,GCash,4439,2028-03-03,2028-03-05
+794,Customer_794,Honda,R1,Touring,Manila,Late Return,Credit Card,14835,2028-03-04,2028-03-06
+795,Customer_795,KTM,GSXR1000,Sport,Cebu,Late Return,Cash,13391,2028-03-05,2028-03-07
+796,Customer_796,Honda,GSXR1000,Touring,Cebu,Returned,Credit Card,7469,2028-03-06,2028-03-08
+797,Customer_797,Suzuki,R1,Naked,Manila,Ongoing,Credit Card,10765,2028-03-07,2028-03-09
+798,Customer_798,Honda,GSXR1000,Touring,Cebu,Ongoing,Cash,6313,2028-03-08,2028-03-10
+799,Customer_799,Yamaha,ZX25R,Naked,Cavite,Late Return,Credit Card,5069,2028-03-09,2028-03-11
+800,Customer_800,Yamaha,ZX25R,Naked,Cebu,Late Return,Credit Card,6954,2028-03-10,2028-03-12
+801,Customer_801,Yamaha,R1,Touring,Laguna,Ongoing,Cash,4650,2028-03-11,2028-03-13
+802,Customer_802,Yamaha,Duke 790,Sport,Davao,Returned,Credit Card,11297,2028-03-12,2028-03-14
+803,Customer_803,KTM,CBR650R,Sport,Cavite,Ongoing,GCash,7914,2028-03-13,2028-03-15
+804,Customer_804,Suzuki,Duke 790,Scooter,Laguna,Ongoing,Credit Card,6157,2028-03-14,2028-03-16
+805,Customer_805,Honda,GSXR1000,Sport,Manila,Ongoing,GCash,8447,2028-03-15,2028-03-17
+806,Customer_806,Honda,CBR650R,Scooter,Cavite,Ongoing,Credit Card,11986,2028-03-16,2028-03-18
+807,Customer_807,Yamaha,R1,Sport,Davao,Late Return,Cash,9443,2028-03-17,2028-03-19
+808,Customer_808,Yamaha,R1,Sport,Davao,Late Return,Cash,5162,2028-03-18,2028-03-20
+809,Customer_809,Kawasaki,CBR650R,Naked,Manila,Returned,Credit Card,5982,2028-03-19,2028-03-21
+810,Customer_810,Suzuki,ZX25R,Scooter,Manila,Returned,Cash,6297,2028-03-20,2028-03-22
+811,Customer_811,KTM,CBR650R,Sport,Cavite,Returned,Credit Card,6568,2028-03-21,2028-03-23
+812,Customer_812,Honda,GSXR1000,Scooter,Cebu,Returned,Cash,6980,2028-03-22,2028-03-24
+813,Customer_813,Kawasaki,ZX25R,Naked,Manila,Ongoing,GCash,9533,2028-03-23,2028-03-25
+814,Customer_814,Kawasaki,R1,Naked,Cebu,Late Return,Credit Card,2483,2028-03-24,2028-03-26
+815,Customer_815,Honda,CBR650R,Scooter,Laguna,Late Return,GCash,7107,2028-03-25,2028-03-27
+816,Customer_816,KTM,Duke 790,Naked,Davao,Returned,GCash,10043,2028-03-26,2028-03-28
+817,Customer_817,Kawasaki,Duke 790,Touring,Cebu,Returned,Credit Card,11416,2028-03-27,2028-03-29
+818,Customer_818,Kawasaki,GSXR1000,Touring,Davao,Ongoing,GCash,11643,2028-03-28,2028-03-30
+819,Customer_819,Suzuki,Duke 790,Naked,Cebu,Ongoing,Credit Card,10971,2028-03-29,2028-03-31
+820,Customer_820,KTM,CBR650R,Touring,Laguna,Returned,GCash,3407,2028-03-30,2028-04-01
+821,Customer_821,Kawasaki,CBR650R,Sport,Manila,Late Return,Credit Card,14540,2028-03-31,2028-04-02
+822,Customer_822,KTM,Duke 790,Scooter,Laguna,Late Return,Credit Card,8424,2028-04-01,2028-04-03
+823,Customer_823,Honda,CBR650R,Sport,Manila,Late Return,Cash,10716,2028-04-02,2028-04-04
+824,Customer_824,Yamaha,GSXR1000,Scooter,Manila,Returned,Credit Card,10237,2028-04-03,2028-04-05
+825,Customer_825,Kawasaki,ZX25R,Naked,Davao,Late Return,Credit Card,5674,2028-04-04,2028-04-06
+826,Customer_826,Suzuki,GSXR1000,Sport,Laguna,Ongoing,GCash,12073,2028-04-05,2028-04-07
+827,Customer_827,Honda,GSXR1000,Naked,Cebu,Ongoing,Credit Card,10580,2028-04-06,2028-04-08
+828,Customer_828,KTM,CBR650R,Naked,Laguna,Returned,Cash,8765,2028-04-07,2028-04-09
+829,Customer_829,Honda,ZX25R,Scooter,Davao,Ongoing,GCash,10797,2028-04-08,2028-04-10
+830,Customer_830,Kawasaki,CBR650R,Scooter,Manila,Returned,GCash,12241,2028-04-09,2028-04-11
+831,Customer_831,KTM,R1,Scooter,Davao,Late Return,Cash,3490,2028-04-10,2028-04-12
+832,Customer_832,Yamaha,CBR650R,Sport,Cavite,Late Return,GCash,7096,2028-04-11,2028-04-13
+833,Customer_833,Honda,CBR650R,Touring,Cavite,Late Return,GCash,5498,2028-04-12,2028-04-14
+834,Customer_834,Kawasaki,CBR650R,Scooter,Cebu,Ongoing,GCash,5275,2028-04-13,2028-04-15
+835,Customer_835,Suzuki,ZX25R,Scooter,Davao,Returned,GCash,12504,2028-04-14,2028-04-16
+836,Customer_836,KTM,CBR650R,Sport,Cebu,Late Return,Cash,10612,2028-04-15,2028-04-17
+837,Customer_837,Honda,ZX25R,Scooter,Cebu,Returned,Cash,6145,2028-04-16,2028-04-18
+838,Customer_838,Honda,Duke 790,Sport,Cavite,Late Return,GCash,3561,2028-04-17,2028-04-19
+839,Customer_839,Yamaha,R1,Naked,Cebu,Ongoing,GCash,5987,2028-04-18,2028-04-20
+840,Customer_840,Yamaha,ZX25R,Scooter,Cavite,Ongoing,Cash,14761,2028-04-19,2028-04-21
+841,Customer_841,Suzuki,Duke 790,Scooter,Manila,Returned,Cash,13331,2028-04-20,2028-04-22
+842,Customer_842,Suzuki,ZX25R,Naked,Davao,Ongoing,Cash,12857,2028-04-21,2028-04-23
+843,Customer_843,Kawasaki,ZX25R,Naked,Cebu,Ongoing,GCash,5935,2028-04-22,2028-04-24
+844,Customer_844,Kawasaki,R1,Naked,Cavite,Returned,GCash,4144,2028-04-23,2028-04-25
+845,Customer_845,Suzuki,GSXR1000,Scooter,Laguna,Late Return,Credit Card,14544,2028-04-24,2028-04-26
+846,Customer_846,Suzuki,GSXR1000,Touring,Cebu,Ongoing,Cash,2545,2028-04-25,2028-04-27
+847,Customer_847,KTM,ZX25R,Touring,Manila,Returned,GCash,13248,2028-04-26,2028-04-28
+848,Customer_848,Yamaha,CBR650R,Touring,Manila,Ongoing,Cash,9451,2028-04-27,2028-04-29
+849,Customer_849,Kawasaki,Duke 790,Scooter,Laguna,Ongoing,GCash,7949,2028-04-28,2028-04-30
+850,Customer_850,Yamaha,CBR650R,Naked,Cavite,Ongoing,Cash,4181,2028-04-29,2028-05-01
+851,Customer_851,Yamaha,CBR650R,Scooter,Cebu,Ongoing,GCash,4699,2028-04-30,2028-05-02
+852,Customer_852,Suzuki,ZX25R,Naked,Cavite,Returned,Credit Card,8268,2028-05-01,2028-05-03
+853,Customer_853,KTM,ZX25R,Scooter,Manila,Returned,Credit Card,10630,2028-05-02,2028-05-04
+854,Customer_854,Honda,ZX25R,Scooter,Cavite,Returned,Cash,8940,2028-05-03,2028-05-05
+855,Customer_855,KTM,ZX25R,Naked,Manila,Ongoing,GCash,14635,2028-05-04,2028-05-06
+856,Customer_856,KTM,GSXR1000,Touring,Cavite,Ongoing,GCash,10133,2028-05-05,2028-05-07
+857,Customer_857,Yamaha,ZX25R,Naked,Laguna,Ongoing,Cash,4050,2028-05-06,2028-05-08
+858,Customer_858,KTM,GSXR1000,Sport,Davao,Returned,GCash,5725,2028-05-07,2028-05-09
+859,Customer_859,Kawasaki,GSXR1000,Sport,Laguna,Ongoing,Cash,2096,2028-05-08,2028-05-10
+860,Customer_860,Yamaha,ZX25R,Naked,Laguna,Late Return,GCash,7554,2028-05-09,2028-05-11
+861,Customer_861,Kawasaki,R1,Scooter,Davao,Ongoing,Cash,3005,2028-05-10,2028-05-12
+862,Customer_862,Honda,Duke 790,Sport,Davao,Late Return,GCash,10553,2028-05-11,2028-05-13
+863,Customer_863,Yamaha,CBR650R,Sport,Cebu,Ongoing,Cash,12332,2028-05-12,2028-05-14
+864,Customer_864,Honda,GSXR1000,Scooter,Cebu,Returned,GCash,14786,2028-05-13,2028-05-15
+865,Customer_865,Yamaha,Duke 790,Scooter,Laguna,Ongoing,Credit Card,7968,2028-05-14,2028-05-16
+866,Customer_866,Suzuki,R1,Touring,Laguna,Late Return,GCash,8736,2028-05-15,2028-05-17
+867,Customer_867,KTM,CBR650R,Scooter,Manila,Late Return,Cash,13423,2028-05-16,2028-05-18
+868,Customer_868,Suzuki,CBR650R,Naked,Manila,Ongoing,Credit Card,3051,2028-05-17,2028-05-19
+869,Customer_869,Honda,GSXR1000,Naked,Cebu,Late Return,GCash,12928,2028-05-18,2028-05-20
+870,Customer_870,KTM,ZX25R,Touring,Cebu,Late Return,Credit Card,11428,2028-05-19,2028-05-21
+871,Customer_871,Yamaha,R1,Sport,Manila,Returned,GCash,8352,2028-05-20,2028-05-22
+872,Customer_872,KTM,GSXR1000,Sport,Manila,Ongoing,Credit Card,2949,2028-05-21,2028-05-23
+873,Customer_873,Kawasaki,R1,Scooter,Cavite,Ongoing,Cash,7453,2028-05-22,2028-05-24
+874,Customer_874,KTM,ZX25R,Naked,Cavite,Ongoing,GCash,9956,2028-05-23,2028-05-25
+875,Customer_875,Kawasaki,ZX25R,Sport,Manila,Late Return,GCash,9542,2028-05-24,2028-05-26
+876,Customer_876,KTM,GSXR1000,Touring,Cavite,Ongoing,Cash,4159,2028-05-25,2028-05-27
+877,Customer_877,Kawasaki,ZX25R,Touring,Davao,Ongoing,Credit Card,9009,2028-05-26,2028-05-28
+878,Customer_878,Honda,Duke 790,Naked,Cebu,Returned,Cash,9393,2028-05-27,2028-05-29
+879,Customer_879,Suzuki,CBR650R,Touring,Cebu,Returned,Cash,8945,2028-05-28,2028-05-30
+880,Customer_880,Yamaha,GSXR1000,Touring,Manila,Returned,Credit Card,4221,2028-05-29,2028-05-31
+881,Customer_881,KTM,R1,Naked,Laguna,Late Return,Cash,11154,2028-05-30,2028-06-01
+882,Customer_882,Suzuki,Duke 790,Scooter,Manila,Ongoing,GCash,13944,2028-05-31,2028-06-02
+883,Customer_883,Yamaha,GSXR1000,Scooter,Cavite,Returned,GCash,11137,2028-06-01,2028-06-03
+884,Customer_884,Yamaha,ZX25R,Touring,Laguna,Returned,GCash,11990,2028-06-02,2028-06-04
+885,Customer_885,Kawasaki,ZX25R,Scooter,Cavite,Returned,Cash,4425,2028-06-03,2028-06-05
+886,Customer_886,Honda,ZX25R,Scooter,Davao,Ongoing,GCash,11324,2028-06-04,2028-06-06
+887,Customer_887,Honda,ZX25R,Touring,Cavite,Ongoing,GCash,12066,2028-06-05,2028-06-07
+888,Customer_888,Suzuki,R1,Scooter,Davao,Ongoing,GCash,8604,2028-06-06,2028-06-08
+889,Customer_889,Honda,Duke 790,Touring,Davao,Late Return,GCash,14682,2028-06-07,2028-06-09
+890,Customer_890,KTM,CBR650R,Sport,Cavite,Late Return,GCash,7740,2028-06-08,2028-06-10
+891,Customer_891,Honda,R1,Naked,Cavite,Returned,GCash,2012,2028-06-09,2028-06-11
+892,Customer_892,Suzuki,R1,Naked,Davao,Ongoing,Cash,1715,2028-06-10,2028-06-12
+893,Customer_893,Honda,CBR650R,Scooter,Laguna,Returned,GCash,8799,2028-06-11,2028-06-13
+894,Customer_894,KTM,CBR650R,Scooter,Davao,Ongoing,GCash,13023,2028-06-12,2028-06-14
+895,Customer_895,Kawasaki,ZX25R,Scooter,Cebu,Ongoing,Credit Card,11864,2028-06-13,2028-06-15
+896,Customer_896,Suzuki,R1,Naked,Davao,Ongoing,Cash,4653,2028-06-14,2028-06-16
+897,Customer_897,Kawasaki,GSXR1000,Sport,Laguna,Late Return,Cash,8950,2028-06-15,2028-06-17
+898,Customer_898,Kawasaki,CBR650R,Sport,Cebu,Late Return,Cash,3206,2028-06-16,2028-06-18
+899,Customer_899,Kawasaki,CBR650R,Naked,Manila,Ongoing,Cash,11798,2028-06-17,2028-06-19
+900,Customer_900,Yamaha,Duke 790,Sport,Manila,Returned,GCash,3067,2028-06-18,2028-06-20
+901,Customer_901,Yamaha,GSXR1000,Naked,Laguna,Ongoing,GCash,11900,2028-06-19,2028-06-21
+902,Customer_902,Kawasaki,GSXR1000,Sport,Davao,Ongoing,Credit Card,12023,2028-06-20,2028-06-22
+903,Customer_903,Suzuki,CBR650R,Touring,Cavite,Returned,Credit Card,11845,2028-06-21,2028-06-23
+904,Customer_904,KTM,ZX25R,Touring,Laguna,Ongoing,Cash,2628,2028-06-22,2028-06-24
+905,Customer_905,KTM,Duke 790,Naked,Cebu,Returned,Credit Card,5010,2028-06-23,2028-06-25
+906,Customer_906,Honda,GSXR1000,Sport,Cebu,Late Return,Credit Card,14015,2028-06-24,2028-06-26
+907,Customer_907,Suzuki,CBR650R,Scooter,Manila,Late Return,Cash,9367,2028-06-25,2028-06-27
+908,Customer_908,Yamaha,GSXR1000,Sport,Cebu,Returned,Cash,13345,2028-06-26,2028-06-28
+909,Customer_909,Kawasaki,Duke 790,Touring,Laguna,Late Return,Credit Card,3865,2028-06-27,2028-06-29
+910,Customer_910,Honda,Duke 790,Touring,Cebu,Late Return,GCash,7083,2028-06-28,2028-06-30
+911,Customer_911,KTM,R1,Sport,Laguna,Returned,Credit Card,6397,2028-06-29,2028-07-01
+912,Customer_912,Yamaha,CBR650R,Sport,Cavite,Late Return,Credit Card,7218,2028-06-30,2028-07-02
+913,Customer_913,Yamaha,Duke 790,Scooter,Manila,Ongoing,GCash,7501,2028-07-01,2028-07-03
+914,Customer_914,Kawasaki,R1,Scooter,Cebu,Ongoing,GCash,12613,2028-07-02,2028-07-04
+915,Customer_915,KTM,R1,Sport,Laguna,Returned,Cash,6067,2028-07-03,2028-07-05
+916,Customer_916,Suzuki,GSXR1000,Sport,Davao,Late Return,Cash,10771,2028-07-04,2028-07-06
+917,Customer_917,Yamaha,GSXR1000,Sport,Manila,Ongoing,Credit Card,13203,2028-07-05,2028-07-07
+918,Customer_918,Kawasaki,R1,Sport,Cavite,Ongoing,GCash,14829,2028-07-06,2028-07-08
+919,Customer_919,Suzuki,GSXR1000,Naked,Laguna,Late Return,Cash,4241,2028-07-07,2028-07-09
+920,Customer_920,KTM,Duke 790,Sport,Cavite,Late Return,Credit Card,4520,2028-07-08,2028-07-10
+921,Customer_921,Yamaha,ZX25R,Scooter,Cavite,Ongoing,GCash,7756,2028-07-09,2028-07-11
+922,Customer_922,Suzuki,Duke 790,Touring,Cebu,Ongoing,Credit Card,1728,2028-07-10,2028-07-12
+923,Customer_923,Suzuki,R1,Naked,Cebu,Returned,Cash,9862,2028-07-11,2028-07-13
+924,Customer_924,Suzuki,R1,Sport,Laguna,Returned,Cash,1794,2028-07-12,2028-07-14
+925,Customer_925,Yamaha,Duke 790,Touring,Davao,Ongoing,GCash,5784,2028-07-13,2028-07-15
+926,Customer_926,Yamaha,GSXR1000,Naked,Laguna,Returned,Credit Card,10117,2028-07-14,2028-07-16
+927,Customer_927,Honda,GSXR1000,Touring,Davao,Ongoing,GCash,14764,2028-07-15,2028-07-17
+928,Customer_928,KTM,R1,Sport,Cavite,Ongoing,Cash,14890,2028-07-16,2028-07-18
+929,Customer_929,Kawasaki,CBR650R,Sport,Manila,Returned,Cash,8301,2028-07-17,2028-07-19
+930,Customer_930,Suzuki,GSXR1000,Scooter,Laguna,Returned,Credit Card,2418,2028-07-18,2028-07-20
+931,Customer_931,Honda,Duke 790,Sport,Laguna,Late Return,Credit Card,12945,2028-07-19,2028-07-21
+932,Customer_932,Kawasaki,GSXR1000,Sport,Davao,Late Return,Credit Card,1998,2028-07-20,2028-07-22
+933,Customer_933,Honda,Duke 790,Naked,Cavite,Late Return,GCash,4309,2028-07-21,2028-07-23
+934,Customer_934,Yamaha,R1,Scooter,Cavite,Ongoing,Credit Card,6461,2028-07-22,2028-07-24
+935,Customer_935,Suzuki,GSXR1000,Naked,Davao,Returned,Credit Card,10517,2028-07-23,2028-07-25
+936,Customer_936,Kawasaki,Duke 790,Touring,Cavite,Ongoing,Cash,5279,2028-07-24,2028-07-26
+937,Customer_937,Kawasaki,R1,Sport,Cebu,Returned,Cash,11550,2028-07-25,2028-07-27
+938,Customer_938,Kawasaki,CBR650R,Touring,Manila,Ongoing,Credit Card,3618,2028-07-26,2028-07-28
+939,Customer_939,Kawasaki,Duke 790,Naked,Laguna,Late Return,Credit Card,7891,2028-07-27,2028-07-29
+940,Customer_940,Kawasaki,CBR650R,Sport,Manila,Late Return,Cash,1645,2028-07-28,2028-07-30
+941,Customer_941,Honda,CBR650R,Sport,Laguna,Late Return,Credit Card,9442,2028-07-29,2028-07-31
+942,Customer_942,Suzuki,ZX25R,Naked,Cebu,Ongoing,GCash,6065,2028-07-30,2028-08-01
+943,Customer_943,Yamaha,GSXR1000,Naked,Cavite,Returned,GCash,13269,2028-07-31,2028-08-02
+944,Customer_944,Yamaha,Duke 790,Naked,Davao,Returned,GCash,1692,2028-08-01,2028-08-03
+945,Customer_945,Yamaha,CBR650R,Naked,Cebu,Late Return,Credit Card,6687,2028-08-02,2028-08-04
+946,Customer_946,Yamaha,ZX25R,Naked,Manila,Late Return,Cash,8137,2028-08-03,2028-08-05
+947,Customer_947,Honda,R1,Sport,Davao,Late Return,Credit Card,13580,2028-08-04,2028-08-06
+948,Customer_948,KTM,Duke 790,Naked,Cavite,Late Return,Credit Card,9743,2028-08-05,2028-08-07
+949,Customer_949,Suzuki,CBR650R,Sport,Cebu,Returned,Cash,3910,2028-08-06,2028-08-08
+950,Customer_950,Kawasaki,GSXR1000,Sport,Davao,Ongoing,Cash,3320,2028-08-07,2028-08-09
+951,Customer_951,KTM,ZX25R,Naked,Cebu,Ongoing,Cash,4464,2028-08-08,2028-08-10
+952,Customer_952,Yamaha,CBR650R,Naked,Cebu,Ongoing,GCash,4021,2028-08-09,2028-08-11
+953,Customer_953,KTM,GSXR1000,Scooter,Cavite,Ongoing,Credit Card,11561,2028-08-10,2028-08-12
+954,Customer_954,Suzuki,CBR650R,Sport,Laguna,Late Return,Cash,4068,2028-08-11,2028-08-13
+955,Customer_955,Kawasaki,Duke 790,Naked,Davao,Late Return,Credit Card,7382,2028-08-12,2028-08-14
+956,Customer_956,Kawasaki,Duke 790,Naked,Cavite,Late Return,GCash,3367,2028-08-13,2028-08-15
+957,Customer_957,Suzuki,Duke 790,Naked,Cebu,Ongoing,GCash,8965,2028-08-14,2028-08-16
+958,Customer_958,Suzuki,ZX25R,Scooter,Cavite,Late Return,Cash,9102,2028-08-15,2028-08-17
+959,Customer_959,Yamaha,Duke 790,Scooter,Laguna,Late Return,Cash,12430,2028-08-16,2028-08-18
+960,Customer_960,Kawasaki,GSXR1000,Touring,Davao,Returned,Credit Card,12961,2028-08-17,2028-08-19
+961,Customer_961,KTM,CBR650R,Sport,Laguna,Returned,Cash,4699,2028-08-18,2028-08-20
+962,Customer_962,Honda,R1,Touring,Manila,Late Return,Credit Card,12271,2028-08-19,2028-08-21
+963,Customer_963,Honda,GSXR1000,Naked,Davao,Returned,Cash,7603,2028-08-20,2028-08-22
+964,Customer_964,Suzuki,GSXR1000,Scooter,Laguna,Returned,Credit Card,13697,2028-08-21,2028-08-23
+965,Customer_965,Yamaha,Duke 790,Scooter,Cebu,Late Return,Credit Card,14627,2028-08-22,2028-08-24
+966,Customer_966,Honda,ZX25R,Touring,Davao,Late Return,Credit Card,1740,2028-08-23,2028-08-25
+967,Customer_967,Kawasaki,CBR650R,Scooter,Davao,Late Return,Credit Card,4940,2028-08-24,2028-08-26
+968,Customer_968,Suzuki,ZX25R,Naked,Cavite,Late Return,GCash,6131,2028-08-25,2028-08-27
+969,Customer_969,KTM,CBR650R,Scooter,Cebu,Ongoing,Credit Card,11099,2028-08-26,2028-08-28
+970,Customer_970,Suzuki,CBR650R,Touring,Manila,Ongoing,Cash,13194,2028-08-27,2028-08-29
+971,Customer_971,KTM,ZX25R,Naked,Laguna,Late Return,GCash,13730,2028-08-28,2028-08-30
+972,Customer_972,Suzuki,GSXR1000,Touring,Cavite,Returned,GCash,9774,2028-08-29,2028-08-31
+973,Customer_973,Suzuki,CBR650R,Scooter,Laguna,Late Return,Credit Card,6577,2028-08-30,2028-09-01
+974,Customer_974,Suzuki,ZX25R,Touring,Manila,Late Return,GCash,5268,2028-08-31,2028-09-02
+975,Customer_975,KTM,CBR650R,Touring,Manila,Returned,Credit Card,10642,2028-09-01,2028-09-03
+976,Customer_976,KTM,R1,Sport,Davao,Ongoing,Cash,9495,2028-09-02,2028-09-04
+977,Customer_977,Suzuki,GSXR1000,Scooter,Manila,Late Return,Credit Card,10302,2028-09-03,2028-09-05
+978,Customer_978,Honda,Duke 790,Scooter,Laguna,Late Return,GCash,14361,2028-09-04,2028-09-06
+979,Customer_979,Yamaha,CBR650R,Touring,Cebu,Ongoing,Cash,7929,2028-09-05,2028-09-07
+980,Customer_980,Yamaha,R1,Sport,Cebu,Ongoing,Credit Card,14776,2028-09-06,2028-09-08
+981,Customer_981,Yamaha,Duke 790,Scooter,Davao,Returned,Cash,5105,2028-09-07,2028-09-09
+982,Customer_982,KTM,Duke 790,Naked,Laguna,Ongoing,Cash,14246,2028-09-08,2028-09-10
+983,Customer_983,KTM,CBR650R,Touring,Laguna,Ongoing,GCash,12975,2028-09-09,2028-09-11
+984,Customer_984,Honda,ZX25R,Scooter,Manila,Ongoing,Cash,3673,2028-09-10,2028-09-12
+985,Customer_985,Yamaha,CBR650R,Naked,Laguna,Returned,GCash,13176,2028-09-11,2028-09-13
+986,Customer_986,Yamaha,R1,Scooter,Cavite,Ongoing,Cash,11214,2028-09-12,2028-09-14
+987,Customer_987,Suzuki,Duke 790,Naked,Manila,Ongoing,Credit Card,8068,2028-09-13,2028-09-15
+988,Customer_988,KTM,CBR650R,Touring,Cavite,Returned,Cash,4101,2028-09-14,2028-09-16
+989,Customer_989,Yamaha,ZX25R,Scooter,Davao,Ongoing,Credit Card,4157,2028-09-15,2028-09-17
+990,Customer_990,Honda,CBR650R,Scooter,Cebu,Ongoing,Credit Card,7580,2028-09-16,2028-09-18
+991,Customer_991,Honda,GSXR1000,Sport,Davao,Returned,Cash,8825,2028-09-17,2028-09-19
+992,Customer_992,Yamaha,ZX25R,Touring,Cebu,Late Return,Credit Card,3659,2028-09-18,2028-09-20
+993,Customer_993,KTM,R1,Naked,Davao,Returned,Cash,12141,2028-09-19,2028-09-21
+994,Customer_994,Honda,Duke 790,Scooter,Laguna,Ongoing,Cash,5330,2028-09-20,2028-09-22
+995,Customer_995,Suzuki,CBR650R,Scooter,Cavite,Ongoing,Credit Card,9813,2028-09-21,2028-09-23
+996,Customer_996,Honda,ZX25R,Naked,Cebu,Ongoing,Credit Card,5868,2028-09-22,2028-09-24
+997,Customer_997,Kawasaki,GSXR1000,Touring,Manila,Returned,GCash,2817,2028-09-23,2028-09-25
+998,Customer_998,Kawasaki,ZX25R,Sport,Cavite,Ongoing,Credit Card,5993,2028-09-24,2028-09-26
+999,Customer_999,KTM,GSXR1000,Sport,Manila,Ongoing,GCash,12210,2028-09-25,2028-09-27
+1000,Customer_1000,Yamaha,R1,Scooter,Cavite,Returned,Credit Card,14772,2028-09-26,2028-09-28
